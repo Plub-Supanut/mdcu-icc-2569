@@ -102,12 +102,12 @@ python -m http.server 8080
 
 โปรเจกต์นี้ทำตาม [Plub-Supanut Project Standard](https://github.com/Plub-Supanut/plub-standard/blob/main/GITHUB_STANDARD.md)
 
-## Attribution / Disclaimer
+## Attribution/Disclaimer
 
 เนื้อหาและเอกสารอ้างอิงเป็นของรายวิชา 3000591 และ 3000457 คณะแพทยศาสตร์ จุฬาลงกรณ์มหาวิทยาลัย และผู้สอนตามที่ระบุในหน้าเว็บ คู่มือนี้เป็นสรุปส่วนตัวเพื่อช่วยการเรียน ไม่ใช่เอกสารทางการของรายวิชา และไม่ใช่คำแนะนำทางการแพทย์หรือกฎหมาย — โปรดยึดประกาศรายวิชาและคำชี้แจงของอาจารย์ผู้สอนเป็นหลัก
 
-## License
+## License decision
 
 License — Personal study notes; not for redistribution as official course material
 
-ไม่มีไฟล์ `LICENSE` แบบ open-source ใน repo นี้ เนื่องจากเนื้อหาเป็นสรุปจากรายวิชา — ดู [Attribution / Disclaimer](#attribution--disclaimer)
+ไม่มีไฟล์ `LICENSE` แบบ open-source ใน repo นี้ เนื่องจากเนื้อหาเป็นสรุปจากรายวิชา — ดู [Attribution/Disclaimer](#attributiondisclaimer)
