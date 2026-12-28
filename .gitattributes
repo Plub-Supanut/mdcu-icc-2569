@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+# Keep HTML byte-identical to the reviewed guide and PDF bytes untouched
+*.html -text
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary

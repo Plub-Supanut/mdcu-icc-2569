@@ -1,0 +1,45 @@
+name: Validate guide
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify required files
+        run: |
+          test -f index.html
+          test -f icc-ethics-2569.pdf
+          test -f assets/og-card.png
+          test -f docs/preview.png
+          test -f docs/releases/v1.0.0.md
+          test -f CHANGELOG.md
+          test -f README.md
+          test -f .nojekyll
+      - name: Verify guide content and headline
+        run: |
+          grep -q '3000591 Introduction to Clinical Clerkship (ICC)' index.html
+          grep -q '3000457 Clinical Ethics and Laws' index.html
+          grep -q '4–22 ม.ค. 2570' index.html
+      - name: Verify binary assets
+        run: |
+          file icc-ethics-2569.pdf assets/og-card.png docs/preview.png
+          # OG card must be 1280x640 and <= 1 MB
+          python3 - <<'PY'
+          from pathlib import Path
+          import struct
+          png = Path('assets/og-card.png').read_bytes()
+          assert png[:8] == b'\x89PNG\r\n\x1a\n', 'og-card.png is not a PNG'
+          w, h = struct.unpack('>II', png[16:24])
+          assert (w, h) == (1280, 640), f'og-card.png is {w}x{h}, expected 1280x640'
+          assert len(png) <= 1024 * 1024, 'og-card.png is larger than 1 MB'
+          print(f'og-card.png: {w}x{h}, {len(png)} bytes')
+          PY

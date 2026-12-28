@@ -1,0 +1,15 @@
+# Local working files (not part of the published repo)
+sources/
+_pdf/
+guide.html
+guide.html.before-design
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*~
+.vscode/
+.idea/

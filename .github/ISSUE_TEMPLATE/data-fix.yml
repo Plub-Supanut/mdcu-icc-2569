@@ -1,0 +1,74 @@
+name: Data fix (date / room / lecturer)
+description: แจ้งข้อมูลในคู่มือที่ผิด — วัน เวลา ห้องเรียน ผู้สอน ลิงก์ หรือกติกา
+title: "data: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ขอบคุณที่ช่วยตรวจสอบคู่มือ ICC & Clinical Ethics 2569
+        โปรดแนบหลักฐานหรือประกาศรายวิชาถ้ามี เพื่อให้ตรวจสอบและแก้ไขได้เร็วขึ้น
+        **ห้ามใส่ข้อมูลผู้ป่วยหรือข้อมูลส่วนบุคคล** ใน issue นี้
+  - type: dropdown
+    id: section
+    attributes:
+      label: ส่วนของคู่มือ
+      options:
+        - ภาพรวมรายวิชา
+        - สัปดาห์ที่ 1 (4–8 ม.ค. 2570)
+        - สัปดาห์ที่ 2 (11–15 ม.ค. 2570)
+        - สัปดาห์ที่ 3 (18–22 ม.ค. 2570)
+        - Workshop / กติกาและสิ่งที่ต้องเตรียม
+        - กฎการลา / การแต่งกาย
+        - การประเมินผล
+        - ลิงก์และเอกสาร
+        - สรุปการยืนยัน
+        - อื่น ๆ
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: ข้อมูลที่ผิดประเภทไหน
+      options:
+        - วัน / เวลา
+        - ห้อง / สถานที่
+        - ผู้สอน
+        - ลิงก์ / เอกสาร
+        - กติกา / การประเมิน
+        - อื่น ๆ
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: ข้อมูลที่แสดงอยู่ตอนนี้
+      description: คัดลอกหรือสรุปสิ่งที่คู่มือแสดงอยู่
+      placeholder: "เช่น พฤ. 14 ม.ค. 13.00–16.00 Emotional wellbeing — ไม่ระบุห้อง"
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: ข้อมูลที่ถูกต้อง
+      description: ระบุสิ่งที่ควรแก้เป็น และอ้างอิงประกาศ/เอกสารต้นทางถ้ามี
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: ลิงก์หรือหลักฐานอ้างอิง
+      placeholder: "https://... (ประกาศรายวิชา / Teams / Google Sheet / syllabus)"
+  - type: input
+    id: group
+    attributes:
+      label: กลุ่มเรียนของคุณ (ถ้าเกี่ยวข้อง)
+      placeholder: "A / B / C / D"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: การตรวจสอบก่อนส่ง
+      options:
+        - label: ฉันตรวจสอบกับประกาศรายวิชาล่าสุดแล้ว (หรือระบุในช่องอ้างอิง)
+          required: true
+        - label: ข้อมูลนี้ไม่มีข้อมูลผู้ป่วยหรือข้อมูลส่วนบุคคล
+          required: true
