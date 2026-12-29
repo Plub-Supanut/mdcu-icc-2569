@@ -110,4 +110,4 @@ python -m http.server 8080
 
 License — Personal study notes; not for redistribution as official course material
 
-ไม่มีไฟล์ `LICENSE` แบบ open-source ใน repo นี้ เนื่องจากเนื้อหาเป็นสรุปจากรายวิชา — ดู [Attribution/Disclaimer](#attributiondisclaimer)
+repo นี้ไม่มี open-source license เนื่องจากเนื้อหาเป็นสรุปจากรายวิชา — เงื่อนไขการใช้งานอยู่ใน [LICENSE](LICENSE) และดู [Attribution/Disclaimer](#attributiondisclaimer)
