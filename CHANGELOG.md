@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-29
+
+### Changed
+
+- **Redesigned the guide into three layers**: at-a-glance overview (stat tiles, course cards, week calendar), an action layer (pre-class checklist), and a detail layer behind `<details>` folds.
+- **New 3-week calendar graphic** — 5-day × 3-week grid with colour-coded activity chips (บรรยาย · workshop · ภาคสนาม · สอบ · SDL · อื่น ๆ), a legend, and `!` markers for days that need preparation; each day links to its schedule card.
+- **Added "ต้องทำก่อน" checklist** — 9 pre-class items sorted by deadline; ticks persist in `localStorage` (`plub.icc.todo`).
+- **Week 1–3 became day cards** — time + topic/activity + venue + warning badges; teacher names moved into per-day `<details>`.
+- **Workshops condensed to "ที่ไหน · เตรียม · ประเมิน"** (3-row cards) with the full instructions in `<details>`.
+- **Rules and assessment became graphics** — stat tiles (`≤16` ชม. / `0` ขาด / `80%`), score weight bars (ICC 70 / 20 / 10; Ethics 100 MCQ) and fail-condition callouts.
+- **Links reorganised into cards** (เอกสารรายวิชา · Instruction 8 ฉบับ · Handouts/Materials · Recordings · ติดต่อ) showing short labels instead of full Drive/Docs IDs; file name lists and contacts are folded.
+- **Responsive rebuild** — 1 column on mobile, 2 columns on tablet/desktop for day cards, workshop and link cards; tap targets ≥ 44px; no horizontal scroll at 320–1440px; dark theme and print CSS kept.
+- Rebuilt `icc-ethics-2569.pdf` (9 pages A4, all `<details>` expanded) and `docs/preview.png`; added `scripts/build_pdf.py` (Playwright) for reproducible PDF builds.
+
 ## [1.0.0] - 2026-12-29
 
 ### Added

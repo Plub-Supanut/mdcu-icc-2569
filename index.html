@@ -4,933 +4,999 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ICC &amp; Clinical Ethics · 4–22 ม.ค. 2570 · กลุ่ม A</title>
+<meta name="description" content="คู่มือหน้าเดียว ICC &amp; Clinical Ethics 2569 (3000591, 3000457) — ปฏิทิน 3 สัปดาห์ checklist ก่อนเรียน และรายละเอียด workshop">
+<meta name="theme-color" content="#0f6b6f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme:light;
-  --ink:#14242d;
-  --ink-soft:#3e505c;
-  --muted:#5f707c;
-  --line:#d7e1e7;
-  --line-soft:#e6eef2;
-  --accent:#0f6b6f;
-  --accent-deep:#0a5154;
-  --accent-soft:#e8f3f3;
-  --accent-line:#a6cdce;
-  --bg:#f3f6f7;
-  --card:#ffffff;
-  --code-bg:#eff4f5;
-  --header-bg:#0f6b6f;
-  --header-ink:#ffffff;
-  --header-sub:rgba(255,255,255,.88);
-  --row-bg:#ffffff;
-  --row-alt:#f7fafb;
-  --first-bg:#eef5f5;
-  --first-alt:#e8f1f2;
-  --sdl-bg:#f4f6f7;
-  --sdl-first:#edf1f2;
-  --sdl-ink:#7b8b95;
-  --head-bg:#e8f3f3;
-  --head-ink:#0a5154;
-  --row-hover:#eef7f7;
-  --first-hover:#e3f0f0;
-  --warn:#9a4a06;
-  --warn-bg:#fff4e5;
-  --warn-line:#f0d2ab;
-  --danger:#9b2727;
-  --danger-bg:#fdeeee;
-  --danger-line:#efc4c4;
+  --ink:#14242d; --ink-soft:#3e505c; --muted:#5f707c;
+  --line:#d7e1e7; --line-soft:#e6eef2;
+  --accent:#0f6b6f; --accent-deep:#0a5154; --accent-soft:#e8f3f3; --accent-line:#a6cdce;
+  --bg:#f3f6f7; --card:#ffffff;
+  --header-bg:#0f6b6f; --header-ink:#ffffff; --header-sub:rgba(255,255,255,.88);
+  --warn:#9a4a06; --warn-bg:#fff4e5; --warn-line:#f0d2ab;
+  --danger:#9b2727; --danger-bg:#fdeeee; --danger-line:#efc4c4;
+  --ok:#1c6b3a; --ok-bg:#e9f6ee; --ok-line:#b7dfc4;
+  --field-bg:#eaf1fb; --field-line:#bcd0f2; --field-ink:#1f4b8f;
+  --sdl-bg:#f4f6f7; --sdl-ink:#5f707c;
   --shadow:0 1px 2px rgba(15,50,55,.04),0 8px 22px rgba(15,50,55,.05);
   --shadow-soft:0 1px 2px rgba(15,50,55,.04);
-  --sticky-shadow:6px 0 10px -8px rgba(15,50,55,.28);
+  --r:12px; --r-sm:8px;
 }
 @media screen and (prefers-color-scheme:dark){
   :root{
     color-scheme:dark;
-    --ink:#e7eff1;
-    --ink-soft:#c1d2d7;
-    --muted:#94a8b1;
-    --line:#2b3f46;
-    --line-soft:#22343a;
-    --accent:#58c0bd;
-    --accent-deep:#8adbd8;
-    --accent-soft:#123236;
-    --accent-line:#2d5a5f;
-    --bg:#0c1417;
-    --card:#111c20;
-    --code-bg:#18272c;
-    --header-bg:#0b4c50;
-    --header-ink:#f3fbfb;
-    --header-sub:rgba(233,249,249,.86);
-    --row-bg:#111c20;
-    --row-alt:#142227;
-    --first-bg:#15272b;
-    --first-alt:#182b30;
-    --sdl-bg:#101a1d;
-    --sdl-first:#122024;
-    --sdl-ink:#788c95;
-    --head-bg:#173b3f;
-    --head-ink:#b9e6e3;
-    --row-hover:#183136;
-    --first-hover:#1c383e;
-    --warn:#f0b26b;
-    --warn-bg:#2a2117;
-    --warn-line:#4b3a25;
-    --danger:#f09595;
-    --danger-bg:#2c1818;
-    --danger-line:#4d2b2b;
+    --ink:#e7eff1; --ink-soft:#c1d2d7; --muted:#94a8b1;
+    --line:#2b3f46; --line-soft:#22343a;
+    --accent:#58c0bd; --accent-deep:#8adbd8; --accent-soft:#123236; --accent-line:#2d5a5f;
+    --bg:#0c1417; --card:#111c20;
+    --header-bg:#0b4c50; --header-ink:#f3fbfb; --header-sub:rgba(233,249,249,.86);
+    --warn:#f0b26b; --warn-bg:#2a2117; --warn-line:#4b3a25;
+    --danger:#f09595; --danger-bg:#2c1818; --danger-line:#4d2b2b;
+    --ok:#8ad7a5; --ok-bg:#122b1d; --ok-line:#27503a;
+    --field-bg:#16273c; --field-line:#2f4a6e; --field-ink:#9dc0f5;
+    --sdl-bg:#101a1d; --sdl-ink:#7d909a;
     --shadow:0 1px 2px rgba(0,0,0,.35),0 10px 24px rgba(0,0,0,.25);
     --shadow-soft:0 1px 2px rgba(0,0,0,.35);
-    --sticky-shadow:6px 0 10px -8px rgba(0,0,0,.55);
   }
 }
 *{box-sizing:border-box}
-html{scroll-padding-top:68px}
+html{scroll-padding-top:60px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 body{
-  margin:0;
+  margin:0; background:var(--bg); color:var(--ink);
   font-family:"IBM Plex Sans Thai","IBM Plex Sans","Noto Sans Thai","Sarabun","Leelawadee UI",system-ui,-apple-system,"Segoe UI",sans-serif;
-  color:var(--ink);
-  background:var(--bg);
-  line-height:1.65;
-  font-size:15px;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
+  font-size:15px; line-height:1.65; -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
 }
 a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;overflow-wrap:anywhere}
 a:hover{color:var(--accent-deep)}
-a:focus-visible,nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
-code{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:.86em;background:var(--code-bg);border:1px solid var(--line);border-radius:4px;padding:1px 5px;color:var(--ink)}
+a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
 b,strong{font-weight:600}
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding-inline:clamp(14px,4vw,24px)}
 
-header{
-  background:var(--header-bg);
-  color:var(--header-ink);
-  padding-top:32px;
-  padding-bottom:30px;
-  padding-left:max(20px,calc((100vw - 1120px)/2 + 24px));
-  padding-right:max(20px,calc((100vw - 1120px)/2 + 24px));
-  border-bottom:1px solid rgba(255,255,255,.18);
-}
-header h1{
-  margin:0 0 8px;
-  padding-left:16px;
-  border-left:3px solid rgba(255,255,255,.5);
-  max-width:940px;
-  font-size:clamp(19px,2.2vw,25px);
-  font-weight:600;
-  line-height:1.4;
-  letter-spacing:-.01em;
-  text-wrap:balance;
-}
-header p{
-  margin:0;
-  padding-left:19px;
-  max-width:940px;
-  color:var(--header-sub);
-  font-size:13.5px;
-  line-height:1.65;
-}
+/* ---------- header ---------- */
+header.site-head{background:var(--header-bg);color:var(--header-ink);padding:20px 0 18px;border-bottom:1px solid rgba(255,255,255,.18)}
+header h1{margin:0;font-size:clamp(19px,2.4vw,24px);font-weight:600;line-height:1.35;letter-spacing:-.01em;text-wrap:balance}
+header .sub{margin:4px 0 0;font-size:12.8px;line-height:1.55;color:var(--header-sub)}
+header .sub + .sub{margin-top:1px}
 
-nav{
-  position:sticky;
-  top:0;
-  z-index:20;
-  display:flex;
-  align-items:center;
-  flex-wrap:nowrap;
-  gap:6px;
-  overflow-x:auto;
-  overscroll-behavior-x:contain;
-  -webkit-overflow-scrolling:touch;
-  scrollbar-width:none;
-  padding:9px max(16px,calc((100vw - 1120px)/2 + 24px));
-  background:var(--card);
-  border-bottom:1px solid var(--line);
-  box-shadow:var(--shadow-soft);
-  font-size:12.5px;
-  white-space:nowrap;
-}
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow-soft)}
+nav .wrap{display:flex;align-items:center;gap:6px;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-block:8px}
 nav::-webkit-scrollbar{display:none}
-nav a{
-  flex:0 0 auto;
-  display:inline-flex;
-  align-items:center;
-  min-height:30px;
-  padding:4px 11px;
-  border:1px solid var(--line-soft);
-  border-radius:999px;
-  background:var(--bg);
-  color:var(--accent-deep);
-  font-weight:600;
-  text-decoration:none;
-  white-space:nowrap;
-  line-height:1.3;
-  transition:background-color .15s ease,border-color .15s ease,color .15s ease;
-}
-nav a:hover{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent-deep)}
-nav a:focus-visible{outline-offset:-2px}
+nav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:34px;padding:4px 11px;border:1px solid var(--line-soft);border-radius:999px;background:var(--bg);color:var(--accent-deep);font-size:12.5px;font-weight:600;line-height:1.3;white-space:nowrap;text-decoration:none;transition:background-color .15s ease,border-color .15s ease}
+nav a:hover{background:var(--accent-soft);border-color:var(--accent-line)}
 
-main{max-width:1120px;margin:0 auto;padding:28px 24px 72px}
-section{margin:0 0 44px;scroll-margin-top:64px}
+/* ---------- sections ---------- */
+main{padding:26px 0 64px}
+section{margin:0 0 36px;scroll-margin-top:56px}
 section:last-child{margin-bottom:0}
+h2{position:relative;margin:0 0 12px;padding:0 0 9px 14px;border-bottom:1px solid var(--line);color:var(--accent-deep);font-size:clamp(17px,2.1vw,20px);font-weight:600;line-height:1.35}
+h2::before{content:"";position:absolute;left:0;top:.16em;bottom:11px;width:4px;border-radius:2px;background:var(--accent)}
+h3{margin:18px 0 8px;font-size:15.5px;font-weight:600;line-height:1.4}
+.lead{margin:-4px 0 14px;color:var(--muted);font-size:13.2px}
+.fine{margin:10px 0 0;color:var(--muted);font-size:12.2px;line-height:1.6}
+.tag{display:inline-block;margin-left:6px;padding:1px 8px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);font-size:11px;font-weight:600;vertical-align:2px}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
 
-h2{
-  position:relative;
-  margin:0 0 14px;
-  padding:0 0 10px 16px;
-  font-size:clamp(18px,1.7vw,21px);
-  font-weight:600;
-  line-height:1.45;
-  letter-spacing:-.01em;
-  color:var(--ink);
-  border-bottom:1px solid var(--line);
-}
-h2::before{content:"";position:absolute;left:0;top:4px;bottom:14px;width:4px;border-radius:2px;background:var(--accent)}
-section#week1 h2,
-section#week2 h2,
-section#week3 h2{
-  margin-bottom:12px;
-  padding:11px 60px 11px 16px;
-  border:1px solid var(--accent-line);
-  border-left:4px solid var(--accent);
-  border-radius:10px;
-  background:var(--accent-soft);
-  color:var(--accent-deep);
-  font-size:clamp(16.5px,1.6vw,19px);
-  line-height:1.5;
-}
-section#week1 h2::before,
-section#week2 h2::before,
-section#week3 h2::before{display:none}
-section#week1 h2::after,
-section#week2 h2::after,
-section#week3 h2::after{
-  content:"";
-  position:absolute;
-  right:15px;
-  top:50%;
-  width:36px;
-  height:5px;
-  transform:translateY(-50%);
-  border-radius:3px;
-  background:linear-gradient(to right,var(--accent) 0 30%,transparent 30% 35%,var(--accent-line) 35% 65%,transparent 65% 70%,var(--accent-line) 70% 100%);
-}
-section#week2 h2::after{background:linear-gradient(to right,var(--accent-line) 0 30%,transparent 30% 35%,var(--accent) 35% 65%,transparent 65% 70%,var(--accent-line) 70% 100%)}
-section#week3 h2::after{background:linear-gradient(to right,var(--accent-line) 0 30%,transparent 30% 35%,var(--accent-line) 35% 65%,transparent 65% 70%,var(--accent) 70% 100%)}
+/* ---------- chips ---------- */
+.chip{display:inline-flex;align-items:center;gap:4px;padding:1px 8px;border:1px solid;border-radius:999px;font-size:11.5px;font-weight:600;line-height:1.7;white-space:nowrap}
+.chip.lec{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent-deep)}
+.chip.ws{background:var(--warn-bg);border-color:var(--warn-line);color:var(--warn)}
+.chip.field{background:var(--field-bg);border-color:var(--field-line);color:var(--field-ink)}
+.chip.exam{background:var(--danger-bg);border-color:var(--danger-line);color:var(--danger)}
+.chip.sdl{background:var(--sdl-bg);border-color:var(--line);color:var(--sdl-ink)}
+.chip.other{background:transparent;border-color:var(--line);color:var(--ink-soft)}
 
-h3{
-  position:relative;
-  margin:26px 0 8px;
-  padding-left:12px;
-  font-size:15.5px;
-  font-weight:600;
-  line-height:1.5;
-  color:var(--accent-deep);
-  break-after:avoid;
-}
-h3::before{content:"";position:absolute;left:0;top:.42em;bottom:.32em;width:3px;border-radius:2px;background:var(--accent-line)}
-
-.table-wrap{
-  margin:0 0 6px;
-  max-width:100%;
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:10px;
-  overflow-x:auto;
-  overflow-y:hidden;
-  -webkit-overflow-scrolling:touch;
-  box-shadow:var(--shadow-soft);
-}
-.table-wrap table{
-  width:100%;
-  min-width:0;
-  margin:0;
-  border-collapse:separate;
-  border-spacing:0;
-  background:transparent;
-  font-size:13.2px;
-  line-height:1.6;
-}
-th,td{
-  padding:9px 12px;
-  vertical-align:top;
-  text-align:left;
-  border-bottom:0.5px solid var(--line);
-  border-right:0.5px solid var(--line);
-  overflow-wrap:break-word;
-}
-th:last-child,td:last-child{border-right:0}
-tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
-thead th{
-  background:var(--head-bg);
-  color:var(--head-ink);
-  font-weight:600;
-  font-size:12.6px;
-  line-height:1.5;
-  border-bottom:1px solid var(--accent-line);
-  white-space:nowrap;
-}
-tbody td{background:var(--row-bg)}
-tbody tr:nth-child(even) td{background:var(--row-alt)}
-tbody td:first-child:not([colspan]){
-  position:sticky;
-  left:0;
-  z-index:1;
-  font-weight:600;
-  background:var(--first-bg);
-}
-tbody tr:nth-child(even) td:first-child:not([colspan]){background:var(--first-alt)}
-tbody th{background:var(--first-bg);color:var(--accent-deep);font-weight:600}
-tbody tr:nth-child(even) th:not([colspan]){background:var(--first-alt)}
-tbody th[colspan]{
-  background:var(--head-bg);
-  color:var(--head-ink);
-  font-weight:600;
-  font-size:12.8px;
-  letter-spacing:.01em;
-  border-bottom:1px solid var(--accent-line);
-}
-.sdl > td,tr.sdl > td,td.sdl{color:var(--sdl-ink);font-style:italic;font-weight:400}
-tr.sdl > td,tr:has(> td.sdl) > td,tr:has(> td.sdl) > th{background:var(--sdl-bg)}
-tr.sdl > td:first-child,tr:has(> td.sdl) > td:first-child{background:var(--sdl-first)}
-
-section#week1 table,
-section#week2 table,
-section#week3 table{min-width:780px}
-section#week1 tbody td:first-child:not([rowspan]),
-section#week1 tbody tr:has(> td[rowspan]) > td:nth-child(2),
-section#week2 tbody td:first-child:not([rowspan]),
-section#week2 tbody tr:has(> td[rowspan]) > td:nth-child(2),
-section#week3 tbody td:first-child:not([rowspan]),
-section#week3 tbody tr:has(> td[rowspan]) > td:nth-child(2){white-space:nowrap;font-variant-numeric:tabular-nums}
-@media screen{
-  section#week1 thead th:nth-child(2),
-  section#week2 thead th:nth-child(2),
-  section#week3 thead th:nth-child(2){width:118px !important}
-}
-
-.files{font-size:12.8px;line-height:1.7;color:var(--ink-soft)}
-p.files{
-  margin:8px 0 16px;
-  padding:9px 12px;
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:8px;
-  overflow-wrap:anywhere;
-}
-table.files{font-size:12.8px}
-table.files td:first-child{font-size:13px;line-height:1.55}
-table.files td:last-child{font-family:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace;font-size:11.4px;line-height:1.6}
-table.files td a{word-break:break-word}
-small{color:var(--muted)}
-section > p small{display:inline-block;line-height:1.65}
-
-.callout{
-  margin:14px 0;
-  padding:11px 16px;
-  background:var(--warn-bg);
-  border:1px solid var(--warn-line);
-  border-left:4px solid var(--warn);
-  border-radius:8px;
-  color:var(--ink);
-  font-size:13.5px;
-  line-height:1.65;
-}
+/* ---------- overview ---------- */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 14px}
+.fact{padding:10px 12px 11px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:var(--shadow-soft)}
+.fact b{display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:24px;font-weight:500;line-height:1.2;color:var(--accent-deep);font-variant-numeric:tabular-nums}
+.fact span{display:block;font-size:11.8px;line-height:1.45;color:var(--muted)}
+.courses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.course{padding:13px 15px 14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-soft)}
+.course .pills{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.course h3{margin:0 0 3px;font-size:14.6px;line-height:1.45;color:var(--ink)}
+.course p{margin:0;font-size:12.8px;color:var(--muted)}
+.kv{margin:0;display:grid;gap:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.kv > div{display:grid;grid-template-columns:124px minmax(0,1fr);gap:10px;padding:9px 14px;border-top:1px solid var(--line-soft)}
+.kv > div:first-child{border-top:0}
+.kv dt{font-size:12.6px;font-weight:600;color:var(--muted)}
+.kv dd{margin:0;font-size:13.2px;line-height:1.6}
+.callout{margin:12px 0;padding:10px 13px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--r-sm);background:var(--accent-soft);font-size:13px;line-height:1.6}
+.callout.warn{background:var(--warn-bg);border-color:var(--warn-line);border-left-color:var(--warn)}
 .callout.danger{background:var(--danger-bg);border-color:var(--danger-line);border-left-color:var(--danger)}
-.callout.info{background:var(--accent-soft);border-color:var(--accent-line);border-left-color:var(--accent)}
+.callout.info{background:var(--accent-soft);border-color:var(--accent-line)}
+.callout > b:first-child{color:inherit}
 
-.cards{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:16px;
-  align-items:stretch;
-  margin-top:4px;
-}
-.card{
-  display:flex;
-  flex-direction:column;
-  min-width:0;
-  padding:16px 18px 17px;
-  background:var(--card);
-  border:1px solid var(--line);
-  border-radius:12px;
-  box-shadow:var(--shadow-soft);
-  font-size:13.4px;
-  line-height:1.65;
-}
-.card h4{
-  position:relative;
-  margin:0 0 10px;
-  padding-bottom:9px;
-  border-bottom:1px solid var(--line);
-  font-size:14.6px;
-  font-weight:600;
-  line-height:1.42;
-  letter-spacing:-.005em;
-  color:var(--accent-deep);
-  overflow-wrap:break-word;
-}
-.card h4::after{content:"";position:absolute;left:0;bottom:-1px;width:34px;height:2px;border-radius:1px;background:var(--accent)}
-.card ul{margin:0 0 0 18px;padding:0}
-.card li{margin:0 0 6px;padding-left:2px}
-.card li:last-child{margin-bottom:0}
-.card li::marker{color:var(--accent-line)}
-.card b{color:var(--ink);font-weight:600}
-.k{
-  display:inline-block;
-  margin-right:4px;
-  padding:0 6px;
-  background:var(--accent-soft);
-  border:1px solid var(--accent-line);
-  border-radius:4px;
-  color:var(--accent-deep);
-  font-weight:600;
-  font-size:12px;
-}
+/* ---------- folds (details) ---------- */
+details.fold{background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:var(--shadow-soft)}
+details.fold + details.fold{margin-top:8px}
+details.fold > summary{display:flex;align-items:center;min-height:40px;padding:8px 13px;cursor:pointer;font-size:13px;font-weight:600;color:var(--accent-deep);list-style:none;user-select:none}
+details.fold > summary::-webkit-details-marker{display:none}
+details.fold > summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;margin-right:8px;border:1px solid var(--accent-line);border-radius:4px;background:var(--accent-soft);font-family:"IBM Plex Mono",monospace;font-size:13px;line-height:1;flex:0 0 auto}
+details.fold[open] > summary::before{content:"–"}
+details.fold .fold-body{padding:2px 13px 12px;font-size:13px;line-height:1.65}
+details.fold .fold-body ul{margin:0 0 0 18px;padding:0}
+details.fold .fold-body li{margin:0 0 3px}
+details.fold .fold-body p{margin:0 0 6px}
+details.fold .fold-body > :last-child{margin-bottom:0}
 
-#rules > ul,#links > ul{list-style:none;margin:10px 0 0;padding:0}
-#rules > ul li,#links > ul li{position:relative;margin:0 0 8px;padding-left:20px}
-#rules > ul li::before,#links > ul li::before{
-  content:"";
-  position:absolute;
-  left:2px;
-  top:.78em;
-  width:9px;
-  height:2px;
-  border-radius:1px;
-  background:var(--accent-line);
-}
+/* ---------- calendar ---------- */
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:11px;height:11px;border:1px solid;border-radius:3px}
+.sw.lec{background:var(--accent-soft);border-color:var(--accent-line)}
+.sw.ws{background:var(--warn-bg);border-color:var(--warn-line)}
+.sw.field{background:var(--field-bg);border-color:var(--field-line)}
+.sw.exam{background:var(--danger-bg);border-color:var(--danger-line)}
+.sw.sdl{background:var(--sdl-bg);border-color:var(--line)}
+.sw.other{background:transparent;border-color:var(--line-soft)}
+.cal{display:grid;gap:8px}
+.cal-row{display:grid;grid-template-columns:96px repeat(5,minmax(0,1fr));gap:8px;align-items:stretch}
+.wk{padding:8px 10px;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:var(--r-sm);align-self:stretch}
+.wk b{display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;font-weight:500;letter-spacing:.04em;color:var(--accent-deep)}
+.wk span{display:block;font-size:11.5px;line-height:1.4;color:var(--accent-deep)}
+.wk em{display:block;margin-top:2px;font-size:10.8px;font-style:normal;line-height:1.35;color:var(--muted)}
+.cell{display:flex;flex-direction:column;gap:4px;min-width:0;padding:7px 9px 8px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);text-decoration:none;color:var(--ink);box-shadow:var(--shadow-soft);transition:border-color .15s ease,background-color .15s ease}
+.cell:hover{border-color:var(--accent-line);background:var(--accent-soft);color:var(--ink)}
+.cell .cd{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:600;color:var(--ink-soft)}
+.cell .cd .mono{font-weight:500;color:var(--muted);font-size:11px}
+.cell .chips{display:flex;flex-wrap:wrap;gap:4px}
+.cell .chip{font-size:11px;padding:0 6px}
+.warn-dot{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;border-radius:50%;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);font-size:10px;font-weight:700;line-height:1}
 
-@media screen and (hover:hover){
-  tbody tr:hover td,tbody tr:hover th:not([colspan]){background:var(--row-hover)}
-  tbody tr:hover td:first-child:not([colspan]){background:var(--first-hover)}
-  tr.sdl:hover td,tr:has(> td.sdl):hover td,tbody tr:hover td.sdl{background:var(--sdl-bg)}
-  tr.sdl:hover td:first-child,tr:has(> td.sdl):hover td:first-child,tbody tr:hover td.sdl:first-child{background:var(--sdl-first)}
-}
+/* ---------- checklist ---------- */
+.checklist{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-soft)}
+.checklist li{border-top:1px solid var(--line-soft)}
+.checklist li:first-child{border-top:0}
+.checklist label{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:start;gap:10px;padding:9px 14px;cursor:pointer}
+.checklist input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--accent);cursor:pointer}
+.checklist .txt{font-size:13.4px;line-height:1.55}
+.checklist .txt b{font-weight:600}
+.checklist .txt small{display:block;color:var(--muted);font-size:12.2px;line-height:1.5}
+.checklist label.done .txt{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
+.checklist label.done .txt small{text-decoration:none}
+.due{display:inline-block;padding:1px 8px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink-soft);font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.7;white-space:nowrap}
 
-@media screen and (max-width:900px){
-  section#week1 thead th:nth-child(4){width:200px !important}
-  section#week1 thead th:nth-child(5){width:120px !important}
-  section#week2 thead th:nth-child(4),
-  section#week3 thead th:nth-child(4){width:225px !important}
-  section#week2 thead th:nth-child(5),
-  section#week3 thead th:nth-child(5){width:130px !important}
-  tbody td:first-child:not([colspan]){box-shadow:1px 0 0 var(--line),var(--sticky-shadow)}
-  #open thead th:first-child{width:190px !important}
-  #open thead th:nth-child(2){width:100px !important}
-  #assess thead th:nth-child(2){width:96px !important}
+/* ---------- day cards ---------- */
+.days{display:grid;gap:10px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-soft);overflow:hidden}
+.day-head{display:flex;align-items:center;gap:8px;padding:9px 14px;background:var(--accent-soft);border-bottom:1px solid var(--accent-line)}
+.day-head .dow{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:500;color:var(--accent-deep)}
+.day-head .date{font-size:13.8px;font-weight:600;color:var(--accent-deep)}
+.day-head .back{margin-left:auto;font-size:11.5px;font-weight:600;color:var(--accent-deep);text-decoration:none;white-space:nowrap}
+.day-head .back:hover{text-decoration:underline}
+.slots{list-style:none;margin:0;padding:3px 14px 5px}
+.slots > li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:5px 0;border-top:1px solid var(--line-soft)}
+.slots > li:first-child{border-top:0}
+.slots .t{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.8px;color:var(--muted);padding-top:2px;font-variant-numeric:tabular-nums}
+.slots .s{font-size:13.6px;line-height:1.5}
+.slots .s b{font-weight:600}
+.slots .s .where{display:block;margin-top:1px;font-size:12.4px;line-height:1.5;color:var(--muted)}
+.flag{display:inline-block;margin-top:3px;padding:1px 7px;border:1px solid var(--warn-line);border-radius:999px;background:var(--warn-bg);color:var(--warn);font-size:11.5px;font-style:normal;font-weight:600;line-height:1.65}
+.slots > li.sdl .s{color:var(--sdl-ink);font-size:12.8px}
+.slots > li.exam .s b{color:var(--danger)}
+.day > details.fold{margin:2px 14px 12px;box-shadow:none}
+.day > details.fold > summary{padding-inline:11px}
+.day > details.fold .fold-body ul{margin:0 0 0 16px}
+.wholist{list-style:none;margin:0;padding:0}
+.wholist li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:2px 0;font-size:12.6px;line-height:1.5}
+.wholist li span{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.4px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* ---------- workshops ---------- */
+.ws-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.ws-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-soft);overflow:hidden}
+.ws-head{padding:11px 14px 9px;border-bottom:1px solid var(--line-soft)}
+.ws-head h3{margin:0 0 4px;font-size:14.4px;line-height:1.4;color:var(--ink)}
+.ws-when{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11.4px;color:var(--muted)}
+.ws-facts{margin:0;padding:4px 14px 10px}
+.ws-facts > div{display:grid;grid-template-columns:50px minmax(0,1fr);gap:8px;padding:4px 0;border-top:1px solid var(--line-soft)}
+.ws-facts > div:first-child{border-top:0}
+.ws-facts dt{font-size:11.4px;font-weight:600;color:var(--accent-deep);padding-top:1px}
+.ws-facts dd{margin:0;font-size:12.9px;line-height:1.55;color:var(--ink-soft)}
+.ws-card > details.fold{margin:0 14px 12px;box-shadow:none}
+
+/* ---------- rules ---------- */
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.stat{padding:11px 13px 12px;background:var(--card);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:var(--shadow-soft)}
+.stat b{display:block;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:24px;font-weight:500;line-height:1.15;color:var(--accent-deep);font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:2px;font-size:11.8px;line-height:1.45;color:var(--muted)}
+.rules{list-style:none;margin:12px 0 0;padding:0}
+.rules li{position:relative;margin:0 0 7px;padding-left:18px;font-size:13.3px;line-height:1.6}
+.rules li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:2px;border-radius:1px;background:var(--accent-line)}
+
+/* ---------- assessment ---------- */
+.wbar{display:flex;height:38px;margin:2px 0 10px;border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden;background:var(--card)}
+.wbar .seg{display:flex;align-items:center;gap:6px;min-width:0;padding:0 10px;font-size:12px;font-weight:600;line-height:1.2;white-space:nowrap;border-left:1px solid rgba(255,255,255,.35);overflow:hidden}
+.wbar .seg:first-child{border-left:0}
+.wbar .seg b{font-family:"IBM Plex Mono",monospace;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums}
+.wbar .mcq{background:var(--accent-soft);color:var(--accent-deep)}
+.wbar .beha{background:var(--field-bg);color:var(--field-ink)}
+.wbar .work{background:var(--warn-bg);color:var(--warn)}
+.crit{list-style:none;margin:0;padding:0}
+.crit li{position:relative;margin:0 0 5px;padding-left:18px;font-size:13px;line-height:1.55}
+.crit li::before{content:"";position:absolute;left:2px;top:.7em;width:8px;height:2px;border-radius:1px;background:var(--accent-line)}
+
+/* ---------- links ---------- */
+.link-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.link-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow-soft);overflow:hidden}
+.link-card > h3{margin:0;padding:10px 14px 8px;border-bottom:1px solid var(--line-soft);font-size:13.2px;color:var(--accent-deep)}
+.link-card ul{list-style:none;margin:0;padding:4px 0}
+.link-card li{border-top:1px solid var(--line-soft)}
+.link-card li:first-child{border-top:0}
+.link-card a{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 10px;min-height:34px;padding:6px 14px;text-decoration:none;color:var(--ink);font-size:13px;line-height:1.5}
+.link-card a:hover{background:var(--accent-soft);color:var(--ink)}
+.link-card a span{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:11px;color:var(--muted);font-weight:400}
+.link-card a:hover span{color:var(--accent-deep)}
+.link-card > details.fold{margin:0;border:0;border-top:1px solid var(--line-soft);border-radius:0;box-shadow:none}
+.filelist{margin:0;padding:0 14px 10px;font-size:12px;line-height:1.6;color:var(--muted)}
+.contacts{list-style:none;margin:0;padding:2px 14px 10px}
+.contacts li{padding:4px 0;font-size:12.8px;line-height:1.55}
+.contacts b{display:block;font-size:12px;color:var(--accent-deep)}
+
+/* ---------- status ---------- */
+.status{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow-soft)}
+.status li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;align-items:start;padding:10px 14px;border-top:1px solid var(--line-soft);font-size:13.2px;line-height:1.55}
+.status li:first-child{border-top:0}
+.st{display:inline-block;padding:1px 8px;border:1px solid;border-radius:999px;font-size:11px;font-weight:600;line-height:1.75;text-align:center}
+.st.ok{background:var(--ok-bg);border-color:var(--ok-line);color:var(--ok)}
+.st.no{background:var(--sdl-bg);border-color:var(--line);color:var(--sdl-ink)}
+.st.wait{background:var(--warn-bg);border-color:var(--warn-line);color:var(--warn)}
+
+/* ---------- responsive ---------- */
+@media screen and (min-width:900px){
+  .days{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
 }
-@media screen and (max-width:840px){
-  .cards{grid-template-columns:1fr;gap:14px}
+@media screen and (max-width:900px) and (min-width:641px){
+  .ws-grid,.link-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .days{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .cal-row{grid-template-columns:72px repeat(5,minmax(0,1fr));gap:5px}
+  .cell{padding:5px 6px}
+  .cell .chip{font-size:10px;padding:0 4px}
+  .slots > li,.wholist li{grid-template-columns:78px minmax(0,1fr)}
+  .wbar{height:auto;flex-direction:column}
+  .wbar .seg{min-height:30px;padding:4px 10px;border-left:0;border-top:1px solid var(--line-soft);white-space:normal}
+  .wbar .seg:first-child{border-top:0}
 }
 @media screen and (max-width:640px){
-  section#overview tbody th,
-  #links table:not(.files) tbody th{width:104px !important}
-  #open table,#assess table{min-width:560px;font-size:12.8px}
-  #open thead th:first-child{width:128px !important}
-  #open thead th:nth-child(2){width:88px !important}
-  .files thead th:first-child,
-  .files tbody td:first-child{width:42% !important}
-  table.files td:last-child{font-size:10.8px}
-}
-@media screen and (max-width:760px){
-  body{font-size:14.5px}
-  header{padding-top:24px;padding-bottom:22px}
-  header h1{font-size:19px;padding-left:13px;border-left-width:2px}
-  header p{font-size:12.8px;padding-left:15px}
-  nav{padding:8px 14px;gap:4px}
-  nav a{padding:4px 10px}
-  main{padding:20px 16px 56px}
-  section{margin-bottom:34px}
-  h2{padding-bottom:9px}
-  section#week1 h2,
-  section#week2 h2,
-  section#week3 h2{padding:10px 54px 10px 13px;border-radius:9px}
-  section#week1 h2::after,
-  section#week2 h2::after,
-  section#week3 h2::after{right:12px;width:32px}
-  h3{margin-top:22px}
-  th,td{padding:8px 10px}
-  .card{padding:15px 16px 16px}
-  .card h4{font-size:14px}
-  .callout{padding:10px 13px;font-size:13px}
+  body{font-size:14px}
+  header.site-head{padding:14px 0 12px}
+  main{padding:18px 0 46px}
+  section{margin-bottom:28px}
+  .courses,.stats{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .fact b,.stat b{font-size:20px}
+  .kv > div{grid-template-columns:1fr;gap:1px;padding:7px 12px}
+  .cal{gap:6px}
+  .cal-row{grid-template-columns:1fr;gap:4px;padding-bottom:5px;border-bottom:1px solid var(--line-soft)}
+  .cal-row:last-child{border-bottom:0;padding-bottom:0}
+  .wk{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;padding:5px 9px;margin-bottom:2px}
+  .wk b{display:inline}
+  .wk span{display:inline;font-size:11.5px}
+  .wk em{display:inline;margin:0;flex-basis:100%}
+  .cell{flex-direction:row;flex-wrap:wrap;align-items:center;gap:5px;padding:6px 9px;min-height:44px}
+  .cell .cd{flex:0 0 auto;gap:6px;margin-right:2px}
+  .cell .chips{display:inline-flex}
+  .cell .chip{font-size:10.5px;padding:0 6px}
+  .checklist label{grid-template-columns:22px minmax(0,1fr) auto;gap:7px 8px;padding:8px 12px}
+  .checklist .txt{font-size:13px}
+  .checklist .txt small{font-size:11.8px}
+  .days{gap:9px}
+  .day-head{padding:4px 12px;min-height:44px}
+  .day-head .back{display:inline-flex;align-items:center;min-height:44px;padding-left:8px}
+  nav a{min-height:44px;padding:6px 12px}
+  .slots{padding:2px 12px 4px}
+  .slots > li{grid-template-columns:72px minmax(0,1fr);gap:8px;padding:3px 0}
+  .slots .t{font-size:10.8px}
+  .slots .s{font-size:12.8px;line-height:1.45}
+  .flag{font-size:11px}
+  .day > details.fold{margin:2px 10px 10px}
+  details.fold > summary{min-height:44px;padding:8px 11px;font-size:12.6px}
+  .ws-head{padding:9px 12px 8px}
+  .ws-facts{padding:2px 12px 8px}
+  .ws-facts > div{padding:3px 0}
+  .ws-facts dt{font-size:11px}
+  .ws-facts dd{font-size:12.6px}
+  .ws-card > details.fold{margin:0 10px 10px}
+  .link-card a{padding:7px 12px;min-height:44px;align-items:center;font-size:12.6px}
+  .link-card a span{display:none}
+  .link-card > h3{padding:8px 12px 6px}
+  .contacts{padding:2px 12px 8px}
+  .status li{grid-template-columns:1fr;gap:4px;padding:8px 12px}
+  .st{justify-self:start}
+  .wbar{height:auto;flex-direction:column;margin-bottom:8px}
+  .wbar .seg{min-height:30px;justify-content:flex-start;padding:4px 10px;border-left:0;border-top:1px solid var(--line-soft);white-space:normal}
+  .wbar .seg:first-child{border-top:0}
 }
 
-@page{size:A4;margin:12mm 10mm 13mm}
+/* ---------- print ---------- */
+@page{size:A4;margin:11mm 10mm}
 @media print{
   html{scroll-behavior:auto}
-  body{background:#fff;color:#14242d;font-size:9.4pt;line-height:1.45}
-  nav{display:none !important}
-  main{max-width:none;margin:0;padding:0 0 5mm}
-  header{
-    padding:12px 14px;
-    background:var(--header-bg);
-    color:#fff;
-    border-bottom:0;
-    -webkit-print-color-adjust:exact;
-    print-color-adjust:exact;
-  }
-  header h1{
-    margin-bottom:4px;
-    padding-left:10px;
-    border-left:2px solid rgba(255,255,255,.5);
-    font-size:14pt;
-    line-height:1.35;
-    letter-spacing:0;
-  }
-  header p{padding-left:12px;font-size:8.6pt;line-height:1.45}
-  section{margin:0 0 5mm;scroll-margin-top:0;break-inside:auto;page-break-inside:auto}
-  h2,h3,h4{break-after:avoid;page-break-after:avoid;break-inside:avoid;page-break-inside:avoid}
-  h2{
-    margin:0 0 3mm;
-    padding:0 0 2mm 10px;
-    font-size:12.5pt;
-    line-height:1.35;
-    letter-spacing:0;
-  }
-  h2::before{top:1px;bottom:6px;width:3px}
-  section#week1 h2,
-  section#week2 h2,
-  section#week3 h2{
-    margin-bottom:2.5mm;
-    padding:6px 12px;
-    border-radius:6px;
-    font-size:11.5pt;
-    -webkit-print-color-adjust:exact;
-    print-color-adjust:exact;
-  }
-  section#week1 h2::after,
-  section#week2 h2::after,
-  section#week3 h2::after{display:none}
-  h3{margin:4mm 0 1.5mm;padding-left:8px;font-size:10.5pt}
-  .table-wrap{
-    margin:0 0 2mm;
-    max-width:none;
-    overflow:visible !important;
-    border:0.5px solid #c9d4db;
-    border-radius:6px;
-    background:#fff;
-    box-shadow:none;
-    break-inside:auto;
-  }
-  .table-wrap table{
-    width:100% !important;
-    min-width:0 !important;
-    max-width:100% !important;
-    table-layout:fixed;
-    border-collapse:collapse;
-    font-size:8.2pt;
-    line-height:1.42;
-  }
-  th,td{
-    position:static !important;
-    padding:4px 5px;
-    border:0.5px solid #c9d4db;
-    overflow-wrap:break-word;
-    word-break:normal;
-    background:transparent !important;
-    box-shadow:none !important;
-  }
-  section#week1 thead th:nth-child(1){width:8% !important}
-  section#week1 thead th:nth-child(2){width:14% !important}
-  section#week1 thead th:nth-child(3){width:28% !important}
-  section#week1 thead th:nth-child(4){width:30% !important}
-  section#week1 thead th:nth-child(5){width:20% !important}
-  section#week2 thead th:nth-child(1){width:8% !important}
-  section#week2 thead th:nth-child(2){width:14% !important}
-  section#week2 thead th:nth-child(3){width:28% !important}
-  section#week2 thead th:nth-child(4){width:32% !important}
-  section#week2 thead th:nth-child(5){width:18% !important}
-  section#week3 thead th:nth-child(1){width:8% !important}
-  section#week3 thead th:nth-child(2){width:14% !important}
-  section#week3 thead th:nth-child(3){width:26% !important}
-  section#week3 thead th:nth-child(4){width:32% !important}
-  section#week3 thead th:nth-child(5){width:20% !important}
-  thead{display:table-header-group}
-  tr{break-inside:avoid;page-break-inside:avoid}
-  thead th{
-    background:#e8f3f3 !important;
-    color:#0a5154 !important;
-    font-size:8pt;
-    white-space:normal;
-    -webkit-print-color-adjust:exact;
-    print-color-adjust:exact;
-  }
-  tbody th:not([colspan]){background:#f1f6f6 !important;color:#0a5154 !important}
-  tbody th[colspan]{background:#e8f3f3 !important;color:#0a5154 !important;font-size:8.2pt}
-  tbody tr:nth-child(even) td{background:transparent !important}
-  tbody td:first-child:not([colspan]){font-weight:600}
-  .sdl > td,tr.sdl > td,td.sdl,tr:has(> td.sdl) > td{color:#6b7a84 !important;font-style:italic}
-  tr.sdl > td,tr:has(> td.sdl) > td{
-    background:#f5f7f8 !important;
-    -webkit-print-color-adjust:exact;
-    print-color-adjust:exact;
-  }
-  .callout{
-    margin:2.5mm 0;
-    padding:6px 9px;
-    font-size:8.8pt;
-    line-height:1.45;
-    break-inside:avoid;
-    page-break-inside:avoid;
-    -webkit-print-color-adjust:exact;
-    print-color-adjust:exact;
-  }
-  .cards{display:block}
-  .card{
-    display:block;
-    margin:0 0 2.5mm;
-    padding:8px 10px;
-    border-radius:6px;
-    box-shadow:none;
-    font-size:8.8pt;
-    line-height:1.45;
-    break-inside:avoid;
-    page-break-inside:avoid;
-  }
-  .card h4{margin-bottom:4px;padding-bottom:4px;font-size:9.6pt;line-height:1.35}
-  .card ul{margin-left:14px}
-  .card li{margin-bottom:2px}
-  a{color:#0a5154 !important;text-decoration:none;overflow-wrap:anywhere;word-break:break-all}
-  table.files{font-size:8pt}
-  table.files thead th:first-child{width:42% !important}
-  table.files td:first-child{font-family:inherit;font-size:8pt;line-height:1.4}
-  table.files td:last-child{font-size:7.3pt;line-height:1.45}
-  table.files td a{word-break:break-all}
-  p.files{
-    margin:1.5mm 0 3mm;
-    padding:4px 6px;
-    font-size:8pt;
-    line-height:1.5;
-    background:#f7f9fa !important;
-    border:0.5px solid #dde5ea;
-    border-radius:4px;
-    -webkit-print-color-adjust:exact;
-    print-color-adjust:exact;
-  }
-  code{background:#f2f5f6 !important;border:0.5px solid #d5dfe5;font-size:7.8pt}
-  #open{break-inside:avoid;page-break-inside:avoid}
-  #rules > ul,#links > ul{margin-top:2mm}
-  #rules > ul li,#links > ul li{margin-bottom:1.5mm;padding-left:16px;break-inside:avoid;page-break-inside:avoid}
+  body{background:#fff;color:#14242d;font-size:9pt;line-height:1.42}
+  nav,.legend,.day-head .back,.warn-dot{display:none !important}
+  header.site-head{padding:10px 12px;background:var(--header-bg) !important;color:#fff !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;border-radius:4px}
+  header h1{font-size:13.5pt}
+  header .sub{font-size:8pt;line-height:1.4}
+  main{padding:4mm 0 0;max-width:none}
+  section{margin:0 0 4mm;scroll-margin-top:0}
+  h2{font-size:11.5pt;padding-bottom:1.5mm;margin-bottom:2mm;break-after:avoid}
+  h3{font-size:10pt;margin:3mm 0 1mm;break-after:avoid}
+  .lead,.fine{font-size:8pt;margin:0 0 1.5mm}
+  .facts,.stats{margin-bottom:2mm;gap:2mm}
+  .fact,.stat{padding:5px 7px;box-shadow:none;break-inside:avoid}
+  .fact b,.stat b{font-size:13pt}
+  .fact span,.stat span{font-size:7.4pt}
+  .courses,.ws-grid,.link-grid{grid-template-columns:1fr 1fr;gap:2mm}
+  .course,.kv,.ws-card,.link-card,.day,.checklist,.status{box-shadow:none;break-inside:avoid}
+  .course,.ws-card,.link-card,.day{padding:0}
+  .course{padding:6px 8px}
+  .kv > div{padding:4px 8px}
+  .cell,.chip,.wbar .seg,.st,.flag,.due{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cal-row{grid-template-columns:60px repeat(5,minmax(0,1fr));gap:1.5mm}
+  .cell{padding:3px 4px;box-shadow:none}
+  .cell .chip{font-size:6.6pt;padding:0 3px}
+  .cal{break-inside:avoid}
+  .days{grid-template-columns:1fr 1fr;gap:2mm}
+  .day-head{padding:4px 8px}
+  .slots{padding:2px 8px 4px}
+  .slots > li{padding:2px 0;grid-template-columns:52px minmax(0,1fr);gap:5px}
+  .slots .t{font-size:6.8pt}
+  .slots .s{font-size:7.6pt}
+  .ws-facts,.ws-head{padding-inline:8px}
+  .ws-facts dd{font-size:7.6pt}
+  details.fold{break-inside:avoid}
+  details.fold > summary{min-height:0;padding:3px 8px;font-size:7.6pt}
+  details.fold > summary::before{display:none}
+  details.fold .fold-body{padding:2px 8px 6px;font-size:7.4pt}
+  .checklist label{padding:4px 8px}
+  .checklist input{display:none}
+  .checklist label{grid-template-columns:minmax(0,1fr) auto}
+  .checklist .txt{font-size:7.8pt}
+  .status li{padding:4px 8px;font-size:7.8pt}
+  a{color:#0a5154 !important;text-decoration:none}
+  .wbar{height:auto;flex-direction:row;break-inside:avoid}
+  .wbar .seg{padding:2px 6px;font-size:7pt;border-left:1px solid #fff;border-top:0}
+  .wbar .seg b{font-size:8.4pt}
+  .link-card a{min-height:0;padding:3px 8px;font-size:7.6pt}
+  .link-card a span{font-size:6.6pt}
+  .filelist,.contacts{padding-inline:8px;font-size:7pt}
+  .rules li,.crit li{font-size:7.8pt;margin-bottom:1mm}
+  .callout{padding:4px 7px;font-size:7.8pt;break-inside:avoid}
   p,li{orphans:2;widows:2}
-  small{color:#5f707c}
 }
 </style>
 </head>
 <body>
-<header>
-  <h1>3000591 Introduction to Clinical Clerkship (ICC) · 3000457 Clinical Ethics and Laws</h1>
-  <p>จ. 4 – ศ. 22 ม.ค. 2570 (ปีการศึกษา 2569) · ชั้นปีที่ 5 · กลุ่ม A · นายศุภณัฐ สมบูรณ์ธนกิจ (AF9.09)</p>
+<header class="site-head">
+  <div class="wrap">
+    <h1>ICC &amp; Clinical Ethics 2569</h1>
+    <p class="sub">3000591 Introduction to Clinical Clerkship (ICC) · 3000457 Clinical Ethics and Laws</p>
+    <p class="sub">จ. 4 – ศ. 22 ม.ค. 2570 · ปีการศึกษา 2569 · ชั้นปีที่ 5 · กลุ่ม A · นายศุภณัฐ สมบูรณ์ธนกิจ (AF9.09)</p>
+  </div>
 </header>
-<nav>
-  <a href="#overview">ภาพรวม</a><a href="#week1">สัปดาห์ 1</a><a href="#week2">สัปดาห์ 2</a><a href="#week3">สัปดาห์ 3</a>
-  <a href="#workshops">Workshop</a><a href="#rules">กฎ/การลา</a><a href="#assess">การประเมิน</a><a href="#links">ลิงก์</a><a href="#open">ยืนยันแล้ว</a>
+
+<nav aria-label="สารบัญ">
+  <div class="wrap">
+    <a href="#overview">ภาพรวม</a>
+    <a href="#calendar">ปฏิทิน</a>
+    <a href="#todo">ต้องทำก่อน</a>
+    <a href="#week1">สัปดาห์ 1</a>
+    <a href="#week2">สัปดาห์ 2</a>
+    <a href="#week3">สัปดาห์ 3</a>
+    <a href="#workshops">Workshop</a>
+    <a href="#rules">กฎ</a>
+    <a href="#assess">ประเมิน</a>
+    <a href="#links">ลิงก์</a>
+    <a href="#open">ยืนยัน</a>
+  </div>
 </nav>
-<main>
 
-<section id="overview">
-<h2>ภาพรวมรายวิชา</h2>
-<div class="table-wrap">
-<table>
-<tbody>
-<tr><th style="width:200px">ICC</th><td>3000591 Introduction to Clinical Clerkship · บทนำเวชปฏิบัติ · 2 (1-2-3) · Letter Grade (A–F) · ภาคปลาย 2568/2569</td></tr>
-<tr><th>Clinical Ethics</th><td>3000457 Clinical Ethics and Laws · จริยศาสตร์คลินิกและกฎหมาย · 1 (0-2-1) · S/U · จัด workshop ร่วมกับ ICC</td></tr>
-<tr><th>ระยะเวลา</th><td>3 สัปดาห์ · จ. 4 – ศ. 22 ม.ค. 2570 · บรรยาย 25 ชม. · กลุ่มย่อย/นำเสนอ 13 ชม. · คลินิก 21 ชม. · SDL</td></tr>
-<tr><th>กลุ่มของผม</th><td><strong>กลุ่ม A</strong> — ยืนยันกับ Plub 29 ธ.ค. 2569 · ชีต «กลุ่ม A» (49 คน, ลำดับที่ 41) · ชีต «Copy of student_list» เป็นเวอร์ชันเก่าที่เขียนว่า C (สลับกลุ่มกับ ชินเกษม คูหากาญจน์ ส่วน ชินดนัย จองสิทธิมหากุล และ ศิริพล คำทรัพย์ ย้ายเข้า C)</td></tr>
-<tr><th>ห้องเรียน สัปดาห์ 1</th><td>ห้องประชุม 325 (เดิม 312/2) อาคาร อปร ชั้น 3 (จ.–พฤ.)</td></tr>
-<tr><th>สถานที่อื่น</th><td>ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16 (ACLS) · ศูนย์ฝึกทักษะการแพทย์เสมือนจริง อาคารภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C (Chest workshop / Orthopedic procedures) · คลินิกผู้สูงวัยสุขภาพดี อาคาร ส.ธ. ชั้น 4 · ห้องประชุมยาใจ ณ สงขลา อาคารหอพักและพัฒนาคณาจารย์ ชั้น 25 (Communication skills) · ห้อง 208/213/214/215 อาคารแพทยพัฒน์ ชั้น 2 (Clinical Ethics) · ห้องทวี ตุมราศวิน (Smart Classroom) อาคาร อปร ชั้น M · ห้องประชุม 324 (เดิม 312/3) อาคาร อปร ชั้น 3 · โถงชั้นล่าง อาคารแพทยพัฒน์ (สอบ MCQ)</td></tr>
-<tr><th>ประกาศ</th><td>Microsoft Teams channel «MDCU77 Call Centre» · เว็บรายวิชา <a href="https://sites.google.com/chula.md/icc">sites.google.com/chula.md/icc</a></td></tr>
-</tbody>
-</table>
-</div>
-<div class="callout info">เอกสารทุกไฟล์ในหน้านี้ต้องใช้บัญชี CU (@student.chula.ac.th / @docchula.com) ดาวน์โหลดสำเนาไว้ที่ <code>C:\Users\Plubs\Documents\MDCU\icc-ethics\sources\</code> แล้ว</div>
+<main class="wrap">
+
+<section id="overview" aria-labelledby="h-overview">
+  <h2 id="h-overview">ภาพรวม</h2>
+  <div class="facts">
+    <div class="fact"><b>3</b><span>สัปดาห์ · 4–22 ม.ค. 2570</span></div>
+    <div class="fact"><b>25</b><span>ชม. บรรยาย</span></div>
+    <div class="fact"><b>13</b><span>ชม. กลุ่มย่อย · นำเสนอ</span></div>
+    <div class="fact"><b>21</b><span>ชม. คลินิก</span></div>
+  </div>
+
+  <div class="courses">
+    <article class="course">
+      <div class="pills"><span class="chip lec">Letter A–F</span><span class="chip other">2 (1-2-3)</span></div>
+      <h3>3000591 Introduction to Clinical Clerkship (ICC)</h3>
+      <p>บทนำเวชปฏิบัติ · ภาคปลาย 2568/2569</p>
+    </article>
+    <article class="course">
+      <div class="pills"><span class="chip ws">S/U</span><span class="chip other">1 (0-2-1)</span></div>
+      <h3>3000457 Clinical Ethics and Laws</h3>
+      <p>จริยศาสตร์คลินิกและกฎหมาย · workshop ร่วมกับ ICC</p>
+    </article>
+  </div>
+
+  <dl class="kv">
+    <div><dt>ห้องเรียน W1</dt><dd>ห้องประชุม 325 (เดิม 312/2) อาคาร อปร ชั้น 3 · จ.–พฤ.</dd></div>
+    <div><dt>กลุ่มของผม</dt><dd><b>กลุ่ม A</b> · ลำดับที่ 41 (49 คน) · ยืนยัน 29 ธ.ค. 2569</dd></div>
+    <div><dt>ประกาศ</dt><dd>Teams «MDCU77 Call Centre» · <a href="https://sites.google.com/chula.md/icc">sites.google.com/chula.md/icc</a></dd></div>
+  </dl>
+
+  <details class="fold">
+    <summary>ที่ตั้งทุกอาคาร (7 แห่ง)</summary>
+    <ul class="fold-body" style="margin:0;padding:2px 13px 12px">
+      <li>ห้องประชุม 325 (เดิม 312/2) อาคาร อปร ชั้น 3 — บรรยาย W1</li>
+      <li>ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16 — ACLS</li>
+      <li>ศูนย์ฝึกทักษะการแพทย์เสมือนจริง อาคารภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C — Chest · Orthopedic</li>
+      <li>คลินิกผู้สูงวัยสุขภาพดี อาคาร ส.ธ. ชั้น 4 — Geriatric care</li>
+      <li>ห้องประชุมยาใจ ณ สงขลา อาคารหอพักและพัฒนาคณาจารย์ ชั้น 25 — Communication skills</li>
+      <li>ห้อง 208 / 213 / 214 / 215 อาคารแพทยพัฒน์ ชั้น 2 — Clinical Ethics workshop</li>
+      <li>ห้องทวี ตุมราศวิน (Smart Classroom) อาคาร อปร ชั้น M · ห้องประชุม 324 (เดิม 312/3) อาคาร อปร ชั้น 3 · โถงชั้นล่าง อาคารแพทยพัฒน์ (สอบ MCQ)</li>
+    </ul>
+  </details>
+
+  <details class="fold">
+    <summary>หมายเหตุกลุ่ม A — ชีตเก่าเขียน C</summary>
+    <div class="fold-body">
+      <p>ยืนยันกับ Plub 29 ธ.ค. 2569 · ชีต «กลุ่ม A» (49 คน, ลำดับที่ 41) · ชีต «Copy of student_list» เป็นเวอร์ชันเก่าที่เขียนว่า C (สลับกลุ่มกับ ชินเกษม คูหากาญจน์ ส่วน ชินดนัย จองสิทธิมหากุล และ ศิริพล คำทรัพย์ ย้ายเข้า C)</p>
+    </div>
+  </details>
+
+  <div class="callout info">เอกสารทุกไฟล์ต้องใช้บัญชี CU (@student.chula.ac.th / @docchula.com) · สำเนาดาวน์โหลดไว้ที่ <span class="mono">C:\Users\Plubs\Documents\MDCU\icc-ethics\sources\</span> แล้ว</div>
 </section>
 
-<section id="week1">
-<h2>สัปดาห์ที่ 1 · จ. 4 – ศ. 8 ม.ค. · บรรยายทั้งชั้น</h2>
-<div class="table-wrap">
-<table>
-<thead><tr><th style="width:72px">วัน</th><th style="width:102px">เวลา</th><th>หัวข้อ</th><th style="width:230px">ผู้สอน</th><th style="width:130px">หมายเหตุ</th></tr></thead>
-<tbody>
-<tr><td rowspan="8">จ. 4</td><td>08.00–08.30</td><td>ปฐมนิเทศ</td><td>ผศ.พญ.พธู ตัณฑ์ไพโรจน์ (ประธานอนุกรรมการรายวิชา)</td><td></td></tr>
-<tr><td>08.30–09.00</td><td>แพทยสภาและองค์กรวิชาชีพอื่น</td><td>ศ.นพ.สมชาย ธนวัฒนาเจริญ</td><td></td></tr>
-<tr><td>09.00–10.00</td><td>Blood transfusion in clinical practice</td><td>รศ.พญ.พรรณดี วัฒนบุญยงเจริญ</td><td></td></tr>
-<tr><td>10.00–11.00</td><td>หลักการใช้ยาปฏิชีวนะ</td><td>ผศ.(พิเศษ) นพ.จักกพัฒน์ วนิชานันท์</td><td></td></tr>
-<tr class="sdl"><td>11.00–12.00</td><td colspan="3">SDL</td><td></td></tr>
-<tr><td>13.00–14.00</td><td>การสั่งจ่ายยาและทบทวนการใช้ยา</td><td>อ.ภญ.พิมพ์ปรียา ขจรชัยกุล</td><td></td></tr>
-<tr><td>14.00–15.00</td><td>Essential issues in Orthopedics</td><td>ผศ.นพ.ชินดนัย หงสประภาส</td><td></td></tr>
-<tr><td>15.00–16.00</td><td>Toxicology</td><td>ผศ.นพ.สุชัย สุเทพารักษ์</td><td><strong>ต้องทำ assignment ก่อน</strong> (ไฟล์ใน Handouts 2568)</td></tr>
-
-<tr><td rowspan="6">อ. 5</td><td>08.00–09.00</td><td>Sepsis and septic shock</td><td>ผศ.(พิเศษ) นพ.อรรถสิทธิ์ โคมินทร์</td><td></td></tr>
-<tr><td>09.00–10.30</td><td>Practical palliative care</td><td>อ.พญ.ปิยพร ทิสยากร · อ.พญ.ปรารถนา โกศลนาคร</td><td></td></tr>
-<tr><td>10.30–11.30</td><td>Emergency in ENT</td><td>อ.นพ.เปรม หวังเจริญ</td><td></td></tr>
-<tr class="sdl"><td>11.30–12.00</td><td colspan="3">SDL</td><td></td></tr>
-<tr><td>13.00–14.00</td><td>Gastroenterology</td><td>รศ.(พิเศษ) นพ.ภาฤทธิ์ เมฆอรุณกมล</td><td></td></tr>
-<tr><td>15.00–16.00</td><td>Nephrology <small>(14.00–15.00 SDL)</small></td><td>ผศ.(พิเศษ) พญ.ณัฏฐา ล้ำเลิศกุล</td><td></td></tr>
-
-<tr><td rowspan="7">พ. 6</td><td>08.00–09.00</td><td>Endocrinology</td><td>อ.พญ.วาสิตา วราชิต ภาคสุข</td><td>ศึกษาหัวข้อ Thyroid Crisis ทาง MedUMore ก่อนเริ่มคาบ</td></tr>
-<tr><td>09.00–10.00</td><td>Hematology</td><td>ศ.นพ.นภชาญ เอื้อประเสริฐ</td><td></td></tr>
-<tr><td>10.00–11.00</td><td>Hospital Accreditation (HA)</td><td>อ.ดร.นพ.สรรธวัช อัศวเรืองชัย</td><td></td></tr>
-<tr><td>11.00–12.00</td><td>Comprehensive care for hospitalized older patients</td><td>อ.นพ.ไอศวรรย์ เพชรล่อเหลียน</td><td></td></tr>
-<tr><td>13.00–14.00</td><td>Essential issues in Trauma</td><td>ศ.นพ.ศุภฤกษ์ ปรีชายุทธ</td><td></td></tr>
-<tr><td>14.00–15.00</td><td>Emergency in OB/GYN</td><td>อ.นพ.นพดล ไชยสิทธิ์</td><td></td></tr>
-<tr><td>15.00–16.00</td><td>Emergency in Ophthalmology</td><td>อ.นพ.ธนาพงษ์ สมกิจรุ่งโรจน์</td><td></td></tr>
-
-<tr><td rowspan="6">พฤ. 7</td><td>08.00–09.00</td><td>Emergency in Pediatrics</td><td>ผศ.พญ.ลลิดา ก้องเกียรติกุล</td><td></td></tr>
-<tr><td>09.00–10.00</td><td>Pediatric cardiopulmonary resuscitation</td><td>ผศ.นพ.วิทวัส ลออคุณ</td><td></td></tr>
-<tr><td>10.00–12.00</td><td>EKG in general practice <small>(2 ชม. ตามเซลล์รวม)</small></td><td>ผศ.(พิเศษ) นพ.วรวุฒิ รุ่งประดับวงศ์</td><td></td></tr>
-<tr><td>13.00–14.00</td><td>Medical professional laws</td><td>ผศ.นพ.ภาณุวัฒน์ ชุติวงศ์</td><td></td></tr>
-<tr><td>14.00–15.00</td><td>Medical records &amp; Medical certificate</td><td>รศ.นพ.วิทยา ศรีดามา</td><td>มีคลิปบันทึกในหน้า Recordings</td></tr>
-<tr class="sdl"><td>15.00–16.00</td><td colspan="3">SDL</td><td></td></tr>
-
-<tr><td rowspan="3">ศ. 8</td><td>08.00–09.30</td><td>Chest (lecture) — recorded lecture</td><td>ศ.นพ.ณัฐพงษ์ เจียมจริยธรรม · ผศ.(พิเศษ) นพ.นพพล ลีลายุวัฒนกุล</td><td>ดูวิดีโอก่อน workshop</td></tr>
-<tr><td>09.30–12.00</td><td>Chest (workshop) — กลุ่ม A, B</td><td>สาขาโรคระบบการหายใจฯ + อายุรศาสตรเวชบำบัดวิกฤต</td><td>ภูมิสิริฯ 11 โซน C · 3 station × 50 นาที</td></tr>
-<tr class="sdl"><td>บ่าย</td><td colspan="3">ว่าง (workshop รอบบ่าย = กลุ่ม C, D)</td><td></td></tr>
-</tbody>
-</table>
-</div>
-<p><small>หมายเหตุ: ตารางเรียนพิมพ์ «พุธ 7» ในช่องพฤหัสบดี (พิมพ์ผิด) — วันที่ 7 ม.ค. 2570 เป็นวันพฤหัสบดี</small></p>
+<section id="calendar" aria-labelledby="h-cal">
+  <h2 id="h-cal">ปฏิทิน 3 สัปดาห์</h2>
+  <p class="lead">กดวันที่เพื่อดูกำหนดการด้านล่าง — <span class="warn-dot" aria-hidden="true">!</span> = มีสิ่งที่ต้องทำ/เตรียมก่อน</p>
+  <div class="legend" aria-hidden="true">
+    <span><i class="sw lec"></i>บรรยาย</span>
+    <span><i class="sw ws"></i>Workshop</span>
+    <span><i class="sw field"></i>ภาคสนาม · คลินิก</span>
+    <span><i class="sw exam"></i>สอบ</span>
+    <span><i class="sw sdl"></i>SDL</span>
+    <span><i class="sw other"></i>อื่น ๆ</span>
+  </div>
+  <div class="cal">
+    <div class="cal-row">
+      <div class="wk"><b>W1</b><span>4–8 ม.ค.</span><em>บรรยายทั้งชั้น</em></div>
+      <a class="cell" href="#d-4"><span class="cd">จ. 4 <i class="warn-dot" title="มีงานต้องทำก่อน">!</i></span><span class="chips"><span class="chip other">ปฐมนิเทศ</span><span class="chip lec">บรรยาย 7</span><span class="chip sdl">SDL 1</span></span></a>
+      <a class="cell" href="#d-5"><span class="cd">อ. 5</span><span class="chips"><span class="chip lec">บรรยาย 5</span><span class="chip sdl">SDL 2</span></span></a>
+      <a class="cell" href="#d-6"><span class="cd">พ. 6 <i class="warn-dot" title="อ่าน MedUMore ก่อน">!</i></span><span class="chips"><span class="chip lec">บรรยาย 7</span></span></a>
+      <a class="cell" href="#d-7"><span class="cd">พฤ. 7 <i class="warn-dot" title="ดูคลิปในหน้า Recordings">!</i></span><span class="chips"><span class="chip lec">บรรยาย 5</span><span class="chip sdl">SDL 1</span></span></a>
+      <a class="cell" href="#d-8"><span class="cd">ศ. 8 <i class="warn-dot" title="ดู recorded lecture ก่อน">!</i></span><span class="chips"><span class="chip lec">Chest lecture</span><span class="chip ws">Chest workshop</span></span></a>
+    </div>
+    <div class="cal-row">
+      <div class="wk"><b>W2</b><span>11–15 ม.ค.</span><em>แบ่งกลุ่ม A–D</em></div>
+      <a class="cell" href="#d-11"><span class="cd">จ. 11 <i class="warn-dot" title="Pretest ACLS + TRC ก่อน">!</i></span><span class="chips"><span class="chip ws">ACLS 1</span></span></a>
+      <a class="cell" href="#d-12"><span class="cd">อ. 12</span><span class="chips"><span class="chip ws">ACLS 2</span></span></a>
+      <a class="cell" href="#d-13"><span class="cd">พ. 13 <i class="warn-dot" title="ดูคลิป + อ่านโจทย์ Ethics">!</i></span><span class="chips"><span class="chip ws">Comm skills</span><span class="chip ws">Ethics workshop</span></span></a>
+      <a class="cell" href="#d-14"><span class="cd">พฤ. 14</span><span class="chips"><span class="chip field">เก็บข้อมูล OPD</span><span class="chip other">Emotional wellbeing</span></span></a>
+      <a class="cell" href="#d-15"><span class="cd">ศ. 15 <i class="warn-dot" title="Barthel · SPPB · คลิปโภชนาการ">!</i></span><span class="chips"><span class="chip sdl">SDL</span><span class="chip ws">Geriatric care</span></span></a>
+    </div>
+    <div class="cal-row">
+      <div class="wk"><b>W3</b><span>18–22 ม.ค.</span><em>กลุ่ม A · สอบปลาย</em></div>
+      <a class="cell" href="#d-18"><span class="cd">จ. 18</span><span class="chips"><span class="chip other">ถ่ายรูป</span><span class="chip ws">Ortho procedures</span></span></a>
+      <a class="cell" href="#d-19"><span class="cd">อ. 19</span><span class="chips"><span class="chip sdl">SDL ทั้งวัน</span></span></a>
+      <a class="cell" href="#d-20"><span class="cd">พ. 20 <i class="warn-dot" title="เตรียม iPad ของกลุ่ม">!</i></span><span class="chips"><span class="chip ws">Medication safety</span><span class="chip sdl">SDL</span></span></a>
+      <a class="cell" href="#d-21"><span class="cd">พฤ. 21</span><span class="chips"><span class="chip field">นำเสนอ Hospital workflows</span></span></a>
+      <a class="cell" href="#d-22"><span class="cd">ศ. 22</span><span class="chips"><span class="chip exam">สอบ MCQ ICC + Ethics</span></span></a>
+    </div>
+  </div>
 </section>
 
-<section id="week2">
-<h2>สัปดาห์ที่ 2 · จ. 11 – ศ. 15 ม.ค. · แบ่งกลุ่ม A–D (หน้านี้ = กลุ่ม A)</h2>
-<div class="table-wrap">
-<table>
-<thead><tr><th style="width:72px">วัน</th><th style="width:118px">เวลา</th><th>กิจกรรม</th><th style="width:270px">สถานที่</th><th style="width:150px">เตรียมตัว</th></tr></thead>
-<tbody>
-<tr><td rowspan="2">จ. 11</td><td>08.00–16.00</td><td><strong>ACLS 1</strong> (เช้า+b่าย) · S/U</td><td>ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16 (โทร 71616)</td><td>Pretest ACLS 2020 + แคปคะแนน</td></tr>
-<tr class="sdl"><td>—</td><td colspan="3">ไม่มีคาบอื่น</td><td></td></tr>
-<tr><td>อ. 12</td><td>08.00–16.00</td><td><strong>ACLS 2</strong> (เช้า+b่าย) · S/U</td><td>ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16</td><td>—</td></tr>
-<tr><td rowspan="2">พ. 13</td><td>08.30–12.00</td><td>Communication skills in critical situations</td><td>ห้องประชุมยาใจ ณ สงขลา อาคารหอพักและพัฒนาคณาจารย์ ชั้น 25</td><td>ดูคลิป + เตรียม role play</td></tr>
-<tr><td>13.00–16.00</td><td>Clinical Ethics workshop (3000457)</td><td>ห้อง 208, 213, 214, 215 อาคารแพทยพัฒน์ ชั้น 2</td><td>อ่านโจทย์ 4 ข้อ + นำโจทย์มา</td></tr>
-<tr><td rowspan="2">พฤ. 14</td><td>09.00–12.00</td><td>Hospital workflows &amp; Standard of service (เก็บข้อมูล)</td><td>โรงพยาบาลจุฬาลงกรณ์ · OPD (โจทย์ A1–A5)</td><td>โจทย์กลุ่มย่อย + สมุดจด</td></tr>
-<tr><td>13.00–16.00</td><td>Emotional wellbeing</td><td><em>ไม่ระบุในตารางเรียน — รอประกาศ</em></td><td>—</td></tr>
-<tr><td rowspan="2">ศ. 15</td><td class="sdl">09.00–12.00</td><td class="sdl">SDL</td><td class="sdl">—</td><td></td></tr>
-<tr><td>13.00–16.00</td><td>Multidisciplinary care for older patients</td><td>คลินิกผู้สูงวัยสุขภาพดี อาคาร ส.ธ. ชั้น 4</td><td>Barthel · SPPB · คลิปโภชนาการ · บทบาทนักสังคมสงเคราะห์</td></tr>
-</tbody>
-</table>
-</div>
-<p><small>กลุ่มอื่นสลับวันกัน (เช่น กลุ่ม B ทำ Communication skills อ.12, กลุ่ม C/D ทำ ACLS/Ortho คนละวัน) — ดูชีต Week 2 ในไฟล์ตารางเรียน</small></p>
+<section id="todo" aria-labelledby="h-todo">
+  <h2 id="h-todo">ต้องทำก่อน</h2>
+  <p class="lead">เรียงตามเดดไลน์ — ติ๊กแล้วจำในเครื่องนี้</p>
+  <ul class="checklist">
+    <li><label><input type="checkbox" data-k="toxic"><span class="txt"><b>Toxicology assignment</b><small>ไฟล์ใน Handouts 2568 (อาจารย์สุชัย)</small></span><span class="due">ก่อน จ. 4</span></label></li>
+    <li><label><input type="checkbox" data-k="thyroid"><span class="txt"><b>ศึกษาหัวข้อ Thyroid Crisis</b><small>ทาง MedUMore ก่อนเริ่มคาบ Endocrinology</small></span><span class="due">ก่อน พ. 6</span></label></li>
+    <li><label><input type="checkbox" data-k="chest"><span class="txt"><b>ดู recorded lecture Chest 3 คลิป</b><small>Lung &amp; pleura ultrasound · Initiation of MV · Arterial puncture (NEJM) — หน้า Recordings</small></span><span class="due">ก่อน ศ. 8</span></label></li>
+    <li><label><input type="checkbox" data-k="acls"><span class="txt"><b>สมัคร TRC + Pretest ACLS 2020</b><small>thaicpr.org → testmoz.com/1962761 (Passcode <code>ACLS2020</code> · 50 ข้อ ผ่าน 35) → แคปชื่อ-คะแนน</small></span><span class="due">ก่อน จ. 11</span></label></li>
+    <li><label><input type="checkbox" data-k="ethics"><span class="txt"><b>อ่านโจทย์ Ethics 4 ข้อ (Study Guide 2568) + นำโจทย์มาด้วย</b><small>ภาคผนวก ข · ทบทวนพื้นฐานจริยธรรม/กฎหมาย</small></span><span class="due">ก่อน พ. 13</span></label></li>
+    <li><label><input type="checkbox" data-k="comm"><span class="txt"><b>ดูคลิป + เตรียม role play Communication skills</b><small>กำหนดตัวแทนกลุ่ม role play แต่ละข้อ</small></span><span class="due">ก่อน พ. 13</span></label></li>
+    <li><label><input type="checkbox" data-k="geri"><span class="txt"><b>ศึกษา Barthel (ADL) · SPPB · วิดีโอโภชนาการ · บทบาทนักสังคมสงเคราะห์</b><small>mdcu.github.io/geriatric/FCC/workshop_protocol</small></span><span class="due">ก่อน ศ. 15</span></label></li>
+    <li><label><input type="checkbox" data-k="hf"><span class="txt"><b>ถามเจ้าหน้าที่ทุกคน (ไม่เว้นคนงาน) ว่า cardiac arrest ณ จุดนั้นทำอย่างไร</b><small>สรุปเป็นไฟล์ Word: ระดับเจ้าหน้าที่ · หน่วยงาน · คำตอบ</small></span><span class="due">พฤ. 14</span></label></li>
+    <li><label><input type="checkbox" data-k="ipad"><span class="txt"><b>เตรียม iPad ของกลุ่ม</b><small>ใช้ฝึกปฏิบัติ Medication safety</small></span><span class="due">ก่อน พ. 20</span></label></li>
+  </ul>
 </section>
 
-<section id="week3">
-<h2>สัปดาห์ที่ 3 · จ. 18 – ศ. 22 ม.ค. · กลุ่ม A</h2>
-<div class="table-wrap">
-<table>
-<thead><tr><th style="width:72px">วัน</th><th style="width:118px">เวลา</th><th>กิจกรรม</th><th style="width:270px">สถานที่</th><th style="width:150px">หมายเหตุ</th></tr></thead>
-<tbody>
-<tr><td rowspan="2">จ. 18</td><td>09.30–12.00</td><td>ถ่ายรูปนิสิต</td><td>ศูนย์เทคโนโลยีการศึกษาแพทยศาสตร์ อาคารอานันทมหิดล ชั้น 5</td><td>ชุดนิสิต</td></tr>
-<tr><td>13.00–16.00</td><td>Orthopedic procedures</td><td>ศูนย์ฝึกทักษะการแพทย์เสมือนจริง อาคารภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C</td><td>13.00–14.30 บรรยาย · 14.30–16.00 ปฏิบัติ</td></tr>
-<tr class="sdl"><td>อ. 19</td><td>ตลอดวัน</td><td colspan="3">SDL (ไม่มีคาบ)</td></tr>
-<tr><td rowspan="2">พ. 20</td><td>09.00–12.00</td><td>Medication safety &amp; Rational prescribing</td><td>ห้องทวี ตุมราศวิน (Smart Classroom) อาคาร อปร ชั้น M</td><td>เตรียม iPad ของกลุ่ม</td></tr>
-<tr class="sdl"><td>13.00–16.00</td><td colspan="3">SDL</td><td></td></tr>
-<tr><td>พฤ. 21</td><td>09.00–16.00</td><td>Hospital workflows &amp; Standard of service (Presentation &amp; Conclusion)</td><td>ห้องประชุม 324 (เดิม 312/3) อาคาร อปร ชั้น 3</td><td>นำเสนอ 10 นาที/กลุ่มย่อย + peer review Google Form</td></tr>
-<tr><td rowspan="2">ศ. 22</td><td>08.30–10.30</td><td><strong>สอบ MCQ: ICC</strong></td><td>โถงชั้นล่าง อาคารแพทยพัฒน์</td><td>70 คะแนน</td></tr>
-<tr><td>10.30–11.20</td><td><strong>สอบ MCQ: Clinical Ethics</strong></td><td>โถงชั้นล่าง อาคารแพทยพัฒน์</td><td>40 ข้อ</td></tr>
-</tbody>
-</table>
-</div>
+<section id="week1" aria-labelledby="h-w1">
+  <h2 id="h-w1">สัปดาห์ที่ 1 · 4–8 ม.ค. 2570</h2>
+  <p class="lead">บรรยายทั้งชั้น · ห้องประชุม 325 (เดิม 312/2) อาคาร อปร ชั้น 3</p>
+  <div class="days">
+    <article class="day" id="d-4">
+      <header class="day-head"><span class="dow">จ.</span><span class="date">4 ม.ค.</span><span class="chip lec">บรรยาย</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.00–08.30</span><span class="s"><b>ปฐมนิเทศ</b></span></li>
+        <li><span class="t">08.30–09.00</span><span class="s"><b>แพทยสภาและองค์กรวิชาชีพอื่น</b></span></li>
+        <li><span class="t">09.00–10.00</span><span class="s"><b>Blood transfusion in clinical practice</b></span></li>
+        <li><span class="t">10.00–11.00</span><span class="s"><b>หลักการใช้ยาปฏิชีวนะ</b></span></li>
+        <li class="sdl"><span class="t">11.00–12.00</span><span class="s">SDL</span></li>
+        <li><span class="t">13.00–14.00</span><span class="s"><b>การสั่งจ่ายยาและทบทวนการใช้ยา</b></span></li>
+        <li><span class="t">14.00–15.00</span><span class="s"><b>Essential issues in Orthopedics</b></span></li>
+        <li><span class="t">15.00–16.00</span><span class="s"><b>Toxicology</b><em class="flag">ทำ assignment ก่อน (Handouts 2568)</em></span></li>
+      </ul>
+      <details class="fold"><summary>ผู้สอน 8 รายการ</summary><ul class="wholist">
+        <li><span>08.00–08.30</span>ผศ.พญ.พธู ตัณฑ์ไพโรจน์ (ประธานอนุกรรมการรายวิชา)</li>
+        <li><span>08.30–09.00</span>ศ.นพ.สมชาย ธนวัฒนาเจริญ</li>
+        <li><span>09.00–10.00</span>รศ.พญ.พรรณดี วัฒนบุญยงเจริญ</li>
+        <li><span>10.00–11.00</span>ผศ.(พิเศษ) นพ.จักกพัฒน์ วนิชานันท์</li>
+        <li><span>13.00–14.00</span>อ.ภญ.พิมพ์ปรียา ขจรชัยกุล</li>
+        <li><span>14.00–15.00</span>ผศ.นพ.ชินดนัย หงสประภาส</li>
+        <li><span>15.00–16.00</span>ผศ.นพ.สุชัย สุเทพารักษ์</li>
+      </ul></details>
+    </article>
+
+    <article class="day" id="d-5">
+      <header class="day-head"><span class="dow">อ.</span><span class="date">5 ม.ค.</span><span class="chip lec">บรรยาย</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.00–09.00</span><span class="s"><b>Sepsis and septic shock</b></span></li>
+        <li><span class="t">09.00–10.30</span><span class="s"><b>Practical palliative care</b></span></li>
+        <li><span class="t">10.30–11.30</span><span class="s"><b>Emergency in ENT</b></span></li>
+        <li class="sdl"><span class="t">11.30–12.00</span><span class="s">SDL</span></li>
+        <li><span class="t">13.00–14.00</span><span class="s"><b>Gastroenterology</b></span></li>
+        <li class="sdl"><span class="t">14.00–15.00</span><span class="s">SDL</span></li>
+        <li><span class="t">15.00–16.00</span><span class="s"><b>Nephrology</b></span></li>
+      </ul>
+      <details class="fold"><summary>ผู้สอน 5 รายการ</summary><ul class="wholist">
+        <li><span>08.00–09.00</span>ผศ.(พิเศษ) นพ.อรรถสิทธิ์ โคมินทร์</li>
+        <li><span>09.00–10.30</span>อ.พญ.ปิยพร ทิสยากร · อ.พญ.ปรารถนา โกศลนาคร</li>
+        <li><span>10.30–11.30</span>อ.นพ.เปรม หวังเจริญ</li>
+        <li><span>13.00–14.00</span>รศ.(พิเศษ) นพ.ภาฤทธิ์ เมฆอรุณกมล</li>
+        <li><span>15.00–16.00</span>ผศ.(พิเศษ) พญ.ณัฏฐา ล้ำเลิศกุล</li>
+      </ul></details>
+    </article>
+
+    <article class="day" id="d-6">
+      <header class="day-head"><span class="dow">พ.</span><span class="date">6 ม.ค.</span><span class="chip lec">บรรยาย</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.00–09.00</span><span class="s"><b>Endocrinology</b><em class="flag">ศึกษาหัวข้อ Thyroid Crisis ทาง MedUMore ก่อนเริ่มคาบ</em></span></li>
+        <li><span class="t">09.00–10.00</span><span class="s"><b>Hematology</b></span></li>
+        <li><span class="t">10.00–11.00</span><span class="s"><b>Hospital Accreditation (HA)</b></span></li>
+        <li><span class="t">11.00–12.00</span><span class="s"><b>Comprehensive care for hospitalized older patients</b></span></li>
+        <li><span class="t">13.00–14.00</span><span class="s"><b>Essential issues in Trauma</b></span></li>
+        <li><span class="t">14.00–15.00</span><span class="s"><b>Emergency in OB/GYN</b></span></li>
+        <li><span class="t">15.00–16.00</span><span class="s"><b>Emergency in Ophthalmology</b></span></li>
+      </ul>
+      <details class="fold"><summary>ผู้สอน 7 รายการ</summary><ul class="wholist">
+        <li><span>08.00–09.00</span>อ.พญ.วาสิตา วราชิต ภาคสุข</li>
+        <li><span>09.00–10.00</span>ศ.นพ.นภชาญ เอื้อประเสริฐ</li>
+        <li><span>10.00–11.00</span>อ.ดร.นพ.สรรธวัช อัศวเรืองชัย</li>
+        <li><span>11.00–12.00</span>อ.นพ.ไอศวรรย์ เพชรล่อเหลียน</li>
+        <li><span>13.00–14.00</span>ศ.นพ.ศุภฤกษ์ ปรีชายุทธ</li>
+        <li><span>14.00–15.00</span>อ.นพ.นพดล ไชยสิทธิ์</li>
+        <li><span>15.00–16.00</span>อ.นพ.ธนาพงษ์ สมกิจรุ่งโรจน์</li>
+      </ul></details>
+    </article>
+
+    <article class="day" id="d-7">
+      <header class="day-head"><span class="dow">พฤ.</span><span class="date">7 ม.ค.</span><span class="chip lec">บรรยาย</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.00–09.00</span><span class="s"><b>Emergency in Pediatrics</b></span></li>
+        <li><span class="t">09.00–10.00</span><span class="s"><b>Pediatric cardiopulmonary resuscitation</b></span></li>
+        <li><span class="t">10.00–12.00</span><span class="s"><b>EKG in general practice</b> <span class="where">2 ชม. ตามเซลล์รวม</span></span></li>
+        <li><span class="t">13.00–14.00</span><span class="s"><b>Medical professional laws</b></span></li>
+        <li><span class="t">14.00–15.00</span><span class="s"><b>Medical records &amp; Medical certificate</b><em class="flag">มีคลิปบันทึกในหน้า Recordings</em></span></li>
+        <li class="sdl"><span class="t">15.00–16.00</span><span class="s">SDL</span></li>
+      </ul>
+      <details class="fold"><summary>ผู้สอน 5 รายการ</summary><ul class="wholist">
+        <li><span>08.00–09.00</span>ผศ.พญ.ลลิดา ก้องเกียรติกุล</li>
+        <li><span>09.00–10.00</span>ผศ.นพ.วิทวัส ลออคุณ</li>
+        <li><span>10.00–12.00</span>ผศ.(พิเศษ) นพ.วรวุฒิ รุ่งประดับวงศ์</li>
+        <li><span>13.00–14.00</span>ผศ.นพ.ภาณุวัฒน์ ชุติวงศ์</li>
+        <li><span>14.00–15.00</span>รศ.นพ.วิทยา ศรีดามา</li>
+      </ul></details>
+    </article>
+
+    <article class="day" id="d-8">
+      <header class="day-head"><span class="dow">ศ.</span><span class="date">8 ม.ค.</span><span class="chip ws">Workshop</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.00–09.30</span><span class="s"><b>Chest (lecture) — recorded lecture</b><em class="flag">ดูวิดีโอก่อน workshop</em></span></li>
+        <li><span class="t">09.30–12.00</span><span class="s"><b>Chest (workshop) — กลุ่ม A, B</b><span class="where">ภูมิสิริฯ 11 โซน C · 3 station × 50 นาที</span></span></li>
+        <li class="sdl"><span class="t">บ่าย</span><span class="s">ว่าง — workshop รอบบ่าย = กลุ่ม C, D</span></li>
+      </ul>
+      <details class="fold"><summary>ผู้สอน · รายละเอียด</summary><ul class="wholist">
+        <li><span>08.00–09.30</span>ศ.นพ.ณัฐพงษ์ เจียมจริยธรรม · ผศ.(พิเศษ) นพ.นพพล ลีลายุวัฒนกุล</li>
+        <li><span>09.30–12.00</span>สาขาโรคระบบการหายใจฯ + อายุรศาสตรเวชบำบัดวิกฤต</li>
+      </ul></details>
+    </article>
+  </div>
+  <p class="fine">หมายเหตุ: ตารางเรียนพิมพ์ «พุธ 7» ในช่องพฤหัสบดี (พิมพ์ผิด) — 7 ม.ค. 2570 เป็นวันพฤหัสบดี</p>
 </section>
 
-<section id="workshops">
-<h2>Workshop · กติกาและสิ่งที่ต้องเตรียม</h2>
-<div class="cards">
+<section id="week2" aria-labelledby="h-w2">
+  <h2 id="h-w2">สัปดาห์ที่ 2 · 11–15 ม.ค. 2570</h2>
+  <p class="lead">แบ่งกลุ่ม A–D · หน้านี้ = กลุ่ม A</p>
+  <div class="days">
+    <article class="day" id="d-11">
+      <header class="day-head"><span class="dow">จ.</span><span class="date">11 ม.ค.</span><span class="chip ws">ACLS</span><span class="chip other">S/U</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.00–16.00</span><span class="s"><b>ACLS 1</b> <span class="where">ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16 (71616) · ไม่มีคาบอื่น</span><em class="flag">Pretest ACLS 2020 + แคปคะแนน</em></span></li>
+      </ul>
+    </article>
 
-<div class="card"><h4>ACLS 1 / ACLS 2 · จ.11 / อ.12 · 08.00–16.00</h4>
-<ul>
-<li><b>สถานที่</b> ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16 โทร 71616</li>
-<li><b>ผู้สอน</b> สาขาโรคหัวใจและหลอดเลือด · วิสัญญีวิทยา · เวชศาสตร์ฉุกเฉิน (ผู้ประสานงาน ผศ.นพ.ตุลชัย อินทรัมพรรย์)</li>
-<li><b>ก่อนวันเรียน (ต้องทำ)</b> สมัครสมาชิก TRC ที่ thaicpr.org (เช็กสถานะถ้าเคยสมัครแล้ว · ถ้ายังไม่มีเลขใบประกอบฯ ใส่ «-») → ทำ <b>Pretest ACLS 2020</b> ที่ testmoz.com/1962761 (Student Login · Passcode <code>ACLS2020</code> · 50 ข้อ ผ่าน 35 ข้อ = 70% · ทำซ้ำได้) → แคปหน้าจอที่มีชื่อ-สกุลและคะแนน ไปยื่นกับเจ้าหน้าที่วันแรกของ ACLS 1</li>
-<li><b>แต่งกาย</b> ชุดนิสิต + เสื้อกาวน์ยาว + บัตร · นิสิตหญิงนำกางเกงขายาวสุภาพมาเปลี่ยนในห้องเรียน (ห้ามใส่มาจากหอพัก · เปลี่ยนกลับเป็นกระโปรงเมื่อเสร็จ) · ห้ามกางเกงเล/กางเกงนอน</li>
-<li><b>อื่น ๆ</b> ห้องแอร์เย็นมาก แนะนำเสื้อกันหนาว · ใส่ mask · ล้างมือก่อนเข้า station ทุกครั้ง</li>
-<li><b>ประเมิน</b> ข้อเขียน + ภาคปฏิบัติ · S/U (ผ่าน = S) · ได้การ์ด TRC</li>
-</ul></div>
+    <article class="day" id="d-12">
+      <header class="day-head"><span class="dow">อ.</span><span class="date">12 ม.ค.</span><span class="chip ws">ACLS</span><span class="chip other">S/U</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.00–16.00</span><span class="s"><b>ACLS 2</b> <span class="where">ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16</span></span></li>
+      </ul>
+    </article>
 
-<div class="card"><h4>Chest · ศ.8 · 09.30–12.00 (กลุ่ม A, B)</h4>
-<ul>
-<li><b>สถานที่</b> ศูนย์ฝึกทักษะการแพทย์เสมือนจริง อาคารภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C</li>
-<li><b>ก่อนเข้า</b> ดู recorded lecture 2 เรื่อง (ตามตาราง 08.00–09.30): Ultrasonography of lung and pleural space (ผศ.(พิเศษ) นพ.นพพล ลีลายุวัฒนกุล) · Initiation of mechanical ventilation (ศ.นพ.ณัฐพงษ์ เจียมจริยธรรม) · Arterial puncture for blood gas (NEJM) — หน้า Recordings</li>
-<li><b>workshop</b> 3 station หมุนเวียน station ละ 50 นาที: Ventilator · Shock · Ultrasound/Blood gas (09.30–10.20 / 10.20–11.10 / 11.10–12.00) · รอบบ่าย 13.00–15.30 = กลุ่ม C, D</li>
-<li><b>ประเมิน</b> การเข้าเรียน + MCQ</li>
-</ul></div>
+    <article class="day" id="d-13">
+      <header class="day-head"><span class="dow">พ.</span><span class="date">13 ม.ค.</span><span class="chip ws">Workshop ×2</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">08.30–12.00</span><span class="s"><b>Communication skills in critical situations</b><span class="where">ห้องประชุมยาใจ ณ สงขลา อาคารหอพักและพัฒนาคณาจารย์ ชั้น 25</span><em class="flag">ดูคลิป + เตรียม role play</em></span></li>
+        <li><span class="t">13.00–16.00</span><span class="s"><b>Clinical Ethics workshop (3000457)</b><span class="where">ห้อง 208, 213, 214, 215 อาคารแพทยพัฒน์ ชั้น 2</span><em class="flag">อ่านโจทย์ 4 ข้อ + นำโจทย์มาด้วย</em></span></li>
+      </ul>
+    </article>
 
-<div class="card"><h4>Communication skills in critical situations · พ.13 · 08.30–12.00</h4>
-<ul>
-<li><b>สถานที่</b> ห้องประชุมยาใจ ณ สงขลา อาคารหอพักและพัฒนาคณาจารย์ ชั้น 25</li>
-<li><b>ผู้สอน</b> อาจารย์ศูนย์ชีวาภิบาล (ประสานงาน อ.นพ.ภรเอก มนัสวานิช)</li>
-<li><b>กำหนดการ</b> 08.30–09.00 Introduction to empathic communication · 09.00–09.10 ชี้แจง workshop · 09.10–09.25 แบ่งกลุ่มย่อยเตรียมแนวทาง · 09.30–10.15 Role play รอบ 1–2 · 10.15–10.30 พัก · 10.30–11.15 Role play รอบ 3–4 · 11.15–11.45 Debriefing · 11.45–12.00 Q&amp;A + feedback</li>
-<li><b>ก่อนวัน</b> ศึกษาวิดีโอ + เตรียมแนวทางการสื่อสาร + กำหนดตัวแทนกลุ่ม role play แต่ละข้อ</li>
-<li><b>ประเมิน</b> ตลอดกิจกรรม (กลุ่มย่อย · role play · อภิปราย) รายบุคคล + รายกลุ่ม</li>
-</ul></div>
+    <article class="day" id="d-14">
+      <header class="day-head"><span class="dow">พฤ.</span><span class="date">14 ม.ค.</span><span class="chip field">ภาคสนาม</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">09.00–12.00</span><span class="s"><b>Hospital workflows &amp; Standard of service (เก็บข้อมูล)</b><span class="where">โรงพยาบาลจุฬาลงกรณ์ · OPD (โจทย์ A1–A5)</span><em class="flag">โจทย์กลุ่มย่อย + สมุดจด</em></span></li>
+        <li><span class="t">13.00–16.00</span><span class="s"><b>Emotional wellbeing</b><span class="where">ไม่ระบุในตารางเรียน — รอประกาศ</span></span></li>
+      </ul>
+    </article>
 
-<div class="card"><h4>Clinical Ethics workshop (3000457) · พ.13 · 13.00–16.00</h4>
-<ul>
-<li><b>สถานที่</b> ห้อง 208, 213, 214, 215 อาคารแพทยพัฒน์ ชั้น 2</li>
-<li><b>รูปแบบ</b> 4 ข้อ หมุนเวียน ข้อละ 30 นาที: วิเคราะห์ 5 นาที · นำเสนอ 5 นาที · Discussion 15 นาที · Summary 5 นาที</li>
-<li><b>ก่อนวัน</b> อ่านโจทย์ 4 ข้อ (Study Guide 2568 ภาคผนวก ข) + ความรู้พื้นฐานทางจริยธรรม/กฎหมาย · <b>นำโจทย์มาด้วย</b></li>
-<li><b>อื่น ๆ</b> แขวนป้ายชื่อให้อาจารย์เห็นชัดเจน · ประเมินพฤติกรรมขณะเรียน (S/U)</li>
-</ul></div>
-
-<div class="card"><h4>Hospital workflows &amp; Standard of service · พฤ.14 เก็บข้อมูล · พฤ.21 นำเสนอ</h4>
-<ul>
-<li><b>เก็บข้อมูล</b> พฤ.14 09.00–12.00 · กลุ่ม A = OPD (โจทย์ A1–A5: ลงทะเบียน/ตรวจสอบสิทธิ · รับการตรวจ/นัด follow up · ตรวจวินิจฉัย · รับยา · สังคมสงเคราะห์) · แบ่งกลุ่มย่อย 5 กลุ่ม 9–10 คน</li>
-<li><b>ภาระเพิ่มเติมทุกกลุ่ม</b> ถามเจ้าหน้าที่ทุกคนที่สัมภาษณ์ (ไม่เว้นคนงาน) ว่า cardiac arrest ณ จุดนั้นจะทำอย่างไร → สรุปเป็นไฟล์ Word (ระดับเจ้าหน้าที่ · หน่วยงาน · คำตอบ)</li>
-<li><b>ส่งงาน</b> Word + PowerPoint → Patsarin.A@chula.ac.th · เอกสาร instruction ยังลงวันที่ปีก่อน («จ. 26 ม.ค. 2569 16.00 น.») — ปีนี้ยังไม่มีวันส่งประกาศ</li>
-<li><b>นำเสนอ</b> พฤ.21 09.00–16.00 ห้องประชุม 324 (เดิม 312/3) อาคาร อปร — ยึดตามตารางเรียน (ยืนยันกับ Plub 29 ธ.ค. 2569) · กลุ่มย่อยละ 10 นาที + หน่วยงานซักถาม · หลังจบชั่วโมงให้ peer review ผ่าน Google Form (ยกเว้นตนเอง · ให้เต็มได้ไม่เกิน 3 คน)</li>
-<li><b>ประเมิน</b> อาจารย์+หน่วยงาน และ peer review · ผ่าน ≥60% · เนื้อหาบางส่วนออก MCQ</li>
-</ul></div>
-
-<div class="card"><h4>Multidisciplinary care for older patients · ศ.15 · 13.00–16.00</h4>
-<ul>
-<li><b>สถานที่</b> คลินิกผู้สูงวัยสุขภาพดี อาคาร ส.ธ. ชั้น 4</li>
-<li><b>รูปแบบ</b> แบ่ง 4 กลุ่ม กลุ่มละ 12–13 คน · workshop 4 ฐาน ฐานละ 35 นาที · ดูว่าตนเองเริ่มที่ฐานไหน</li>
-<li><b>ต้องศึกษาล่วงหน้า</b> Barthel index (ADL) · protocol + ฟอร์ม SPPB · วิดีโอโภชนาการผู้สูงวัย · บทบาทนักสังคมสงเคราะห์ (แผ่นพับ + วิดีโอ) — <a href="https://mdcu.github.io/geriatric/FCC/workshop_protocol">mdcu.github.io/geriatric/FCC/workshop_protocol</a></li>
-<li><b>เสริม</b> ช่อง YouTube คลินิก · เอกสารคำสอน · ลักษณะอาหารเหลว · STEADI (CDC) · โบรชัวร์อาหาร</li>
-<li><b>ประเมิน</b> global assessment of active participation โดยอาจารย์และทีมสหสาขา</li>
-</ul></div>
-
-<div class="card"><h4>Orthopedic procedures · จ.18 · 13.00–16.00</h4>
-<ul>
-<li><b>สถานที่</b> ศูนย์ฝึกทักษะการแพทย์เสมือนจริง อาคารภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C</li>
-<li><b>ผู้สอน</b> ภาควิชาออร์โธปิดิกส์ + สาขาโรคข้อและรูมาติสซั่ม (ประสานงานหลัก ผศ.นพ.กฤษณ์ เจริญลาภ)</li>
-<li><b>เวลา</b> 13.00–14.30 บรรยาย · 14.30–16.00 ฝึกปฏิบัติ</li>
-<li><b>ประเมิน</b> การเข้าเรียน</li>
-</ul></div>
-
-<div class="card"><h4>Medication safety &amp; Rational prescribing · พ.20 · 09.00–12.00</h4>
-<ul>
-<li><b>สถานที่</b> ห้องทวี ตุมราศวิน (Smart Classroom) อาคาร อปร ชั้น M</li>
-<li><b>ผู้สอน</b> ภาควิชาเภสัชวิทยา (ประสานงานหลัก ผศ.ดร.นพ.นพดล วัชระชัยสุรพล)</li>
-<li><b>เตรียม</b> ให้แต่ละกลุ่มเตรียม iPad สำหรับฝึกปฏิบัติ</li>
-<li><b>ประเมิน</b> การเข้าเรียน + MCQ</li>
-</ul></div>
-
-<div class="card"><h4>Emotional wellbeing · พฤ.14 · 13.00–16.00</h4>
-<ul><li>ตารางเรียนไม่ระบุสถานที่/ผู้สอน และไม่มี instruction แยกในเว็บรายวิชา — รอประกาศจากรายวิชา (Teams «MDCU77 Call Centre»)</li></ul></div>
-
-</div>
+    <article class="day" id="d-15">
+      <header class="day-head"><span class="dow">ศ.</span><span class="date">15 ม.ค.</span><span class="chip ws">Geriatric</span><span class="chip sdl">SDL</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li class="sdl"><span class="t">09.00–12.00</span><span class="s">SDL</span></li>
+        <li><span class="t">13.00–16.00</span><span class="s"><b>Multidisciplinary care for older patients</b><span class="where">คลินิกผู้สูงวัยสุขภาพดี อาคาร ส.ธ. ชั้น 4</span><em class="flag">Barthel · SPPB · คลิปโภชนาการ · บทบาทนักสังคมสงเคราะห์</em></span></li>
+      </ul>
+    </article>
+  </div>
+  <p class="fine">กลุ่มอื่นสลับวันกัน (เช่น กลุ่ม B ทำ Communication skills อ. 12 · กลุ่ม C/D ทำ ACLS/Ortho คนละวัน) — ดูชีต Week 2 ในไฟล์ตารางเรียน</p>
 </section>
 
-<section id="rules">
-<h2>กฎการลา · การแต่งกาย</h2>
-<div class="callout danger"><b>ลาค่อนข้างยาก:</b> «ใครที่จะมีแพลนลาเรียน ให้ทักหา อ.ทชา ใน MS Teams เพื่อปรึกษาเรื่องการลาก่อนเสมอ» (ประกาศรายวิชา)</div>
-<ul>
-<li>ยื่นใบลาตามประกาศคณะ «แนวปฏิบัติในการลาของนิสิตในหลักสูตรแพทยศาสตรบัณฑิต พ.ศ. 2565» ที่ฝ่ายวิชาการ ตึกอานันทมหิดล ชั้น 4 · ขาดเรียนโดยไม่ยื่น → เสี่ยงได้ <b>F</b></li>
-<li>ลารวมได้ <b>ไม่เกิน 16 ชั่วโมง</b> ใน 3 สัปดาห์ · เกินกำหนดพิจารณาโดยคณะอนุกรรมการฯ</li>
-<li>ช่วง <b>workshop และ ACLS ต้องเข้าครบ</b> ตามที่รายวิชากำหนด (ขาดไม่ได้) — กรณีจำเป็นพิจารณาโดยอนุกรรมการฯ</li>
-<li>แต่งกายตามข้อบังคับจุฬาฯ + เสื้อกาวน์ยาว + บัตรประจำตัวตลอดเวลาที่เรียนกลุ่มย่อย · แต่งผิดอาจไม่ให้เข้าเรียนและถือว่าขาดเรียน (ยกเว้น ACLS เรื่องกางเกงสุภาพ)</li>
-<li>ลงชื่อเข้าเรียนแทนกัน → 0 คะแนนส่วนนั้น + รายงานต่อกลุ่มวิชาการพัฒนาตนเองฯ และฝ่ายกิจการนิสิต</li>
-<li>Clinical Ethics: เรียน <b>น้อยกว่า 80%</b> → U (ถ้าอนุกรรมการฯ เห็นว่าไม่มีเหตุอันควร)</li>
-<li>บรรยาย (สัปดาห์ 1–2): live lecture / Q&amp;A / recording — ศึกษาหัวข้อมาก่อนเข้าเรียน ตรงเวลา</li>
-</ul>
+<section id="week3" aria-labelledby="h-w3">
+  <h2 id="h-w3">สัปดาห์ที่ 3 · 18–22 ม.ค. 2570</h2>
+  <p class="lead">กลุ่ม A · ปิดบล็อคด้วยสอบ MCQ</p>
+  <div class="days">
+    <article class="day" id="d-18">
+      <header class="day-head"><span class="dow">จ.</span><span class="date">18 ม.ค.</span><span class="chip ws">Ortho</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">09.30–12.00</span><span class="s"><b>ถ่ายรูปนิสิต</b><span class="where">ศูนย์เทคโนโลยีการศึกษาแพทยศาสตร์ อาคารอานันทมหิดล ชั้น 5</span><em class="flag">ชุดนิสิต</em></span></li>
+        <li><span class="t">13.00–16.00</span><span class="s"><b>Orthopedic procedures</b><span class="where">ศูนย์ฝึกทักษะการแพทย์เสมือนจริง อาคารภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C</span><em class="flag">13.00–14.30 บรรยาย · 14.30–16.00 ปฏิบัติ</em></span></li>
+      </ul>
+    </article>
+
+    <article class="day" id="d-19">
+      <header class="day-head"><span class="dow">อ.</span><span class="date">19 ม.ค.</span><span class="chip sdl">SDL</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li class="sdl"><span class="t">ตลอดวัน</span><span class="s">SDL (ไม่มีคาบ)</span></li>
+      </ul>
+    </article>
+
+    <article class="day" id="d-20">
+      <header class="day-head"><span class="dow">พ.</span><span class="date">20 ม.ค.</span><span class="chip ws">Medication safety</span><span class="chip sdl">SDL</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">09.00–12.00</span><span class="s"><b>Medication safety &amp; Rational prescribing</b><span class="where">ห้องทวี ตุมราศวิน (Smart Classroom) อาคาร อปร ชั้น M</span><em class="flag">เตรียม iPad ของกลุ่ม</em></span></li>
+        <li class="sdl"><span class="t">13.00–16.00</span><span class="s">SDL</span></li>
+      </ul>
+    </article>
+
+    <article class="day" id="d-21">
+      <header class="day-head"><span class="dow">พฤ.</span><span class="date">21 ม.ค.</span><span class="chip field">นำเสนอ</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li><span class="t">09.00–16.00</span><span class="s"><b>Hospital workflows &amp; Standard of service (Presentation &amp; Conclusion)</b><span class="where">ห้องประชุม 324 (เดิม 312/3) อาคาร อปร ชั้น 3</span><em class="flag">นำเสนอ 10 นาที/กลุ่มย่อย + peer review Google Form</em></span></li>
+      </ul>
+    </article>
+
+    <article class="day" id="d-22">
+      <header class="day-head"><span class="dow">ศ.</span><span class="date">22 ม.ค.</span><span class="chip exam">สอบ</span><a class="back" href="#calendar">ปฏิทิน ↑</a></header>
+      <ul class="slots">
+        <li class="exam"><span class="t">08.30–10.30</span><span class="s"><b>สอบ MCQ: ICC</b><span class="where">โถงชั้นล่าง อาคารแพทยพัฒน์ · 70 คะแนน</span></span></li>
+        <li class="exam"><span class="t">10.30–11.20</span><span class="s"><b>สอบ MCQ: Clinical Ethics</b><span class="where">โถงชั้นล่าง อาคารแพทยพัฒน์ · 40 ข้อ</span></span></li>
+      </ul>
+    </article>
+  </div>
 </section>
 
-<section id="assess">
-<h2>การประเมินผล</h2>
-<div class="table-wrap">
-<table>
-<thead><tr><th>รายการ</th><th style="width:110px">น้ำหนัก</th><th>เกณฑ์</th></tr></thead>
-<tbody>
-<tr><th colspan="3">3000591 ICC · Letter Grade</th></tr>
-<tr><td>1. ความรู้และทักษะทางปัญญา — MCQs</td><td>70 คะแนน</td><td>MPL Modified Cohen (60% ของ percentile ที่ 95)</td></tr>
-<tr><td>2. สถานการณ์จำลอง — ACLS</td><td>S/U</td><td>ผ่านทั้งภาคปฏิบัติและข้อเขียน</td></tr>
-<tr><td>3. พฤติกรรมในการเรียน — อาจารย์/หน่วยงาน 3.1 + เพื่อนร่วมกลุ่ม 3.2</td><td>20 คะแนน</td><td>MPL ร้อยละ 60</td></tr>
-<tr><td>4. งานกลุ่ม — นำเสนอ Hospital workflows (รวม peer review)</td><td>10 คะแนน</td><td>MPL ร้อยละ 60</td></tr>
-<tr><td colspan="3">ไม่ปัดเศษทศนิยม · ได้ F ถ้า: คะแนน &lt; MPL · ACLS ได้ U · พฤติกรรม/ผลงาน &lt; MPL · ขาดเกิน 16 ชม. · สอบแก้ตัวได้ 1 ครั้ง (ความรู้/ทักษะเท่านั้น) ผ่าน = D</td></tr>
-<tr><th colspan="3">3000457 Clinical Ethics and Laws · S/U</th></tr>
-<tr><td>ความรู้และทักษะทางปัญญา — MCQ 40 ข้อ</td><td>100 คะแนน</td><td>MPL Modified Ebel</td></tr>
-<tr><td>พฤติกรรมในการเรียน (workshop)</td><td>S/U</td><td>ผ่าน = S</td></tr>
-<tr><td>ผลงานใน 3000499 — รายงาน RES discussion ชั้นปีที่ 4 (อายุรฯ · กุมารฯ · ศัลยฯ · สูติ-นรีฯ)</td><td>S/U</td><td>ผ่าน = S</td></tr>
-<tr><td colspan="3">ได้ U ถ้า: MCQ &lt; MPL · พฤติกรรมหรือผลงาน U · เวลาเรียน &lt;80% · สอบแก้ตัว 1 ครั้ง (MCQ + รายงาน)</td></tr>
-</tbody>
-</table>
-</div>
+<section id="workshops" aria-labelledby="h-ws">
+  <h2 id="h-ws">Workshop · ที่ไหน · เตรียม · ประเมิน</h2>
+  <p class="lead">รายละเอียดเต็มอยู่ใน "รายละเอียด" ของแต่ละการ์ด</p>
+  <div class="ws-grid">
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>ACLS 1 &amp; ACLS 2</h3><div class="ws-when">จ. 11 + อ. 12 · 08.00–16.00 · S/U</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>ศูนย์ฝึกการกู้ชีพและทักษะเสมือนจริง อาคาร ส.ธ. ชั้น 16 (71616)</dd></div>
+        <div><dt>เตรียม</dt><dd>TRC + Pretest ACLS 2020 → แคปคะแนน · ชุดนิสิต + กาวน์ยาว + บัตร · เสื้อกันหนาว</dd></div>
+        <div><dt>ประเมิน</dt><dd>ข้อเขียน + ปฏิบัติ · ผ่าน = S · ได้การ์ด TRC</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>ผู้สอน</b> สาขาโรคหัวใจและหลอดเลือด · วิสัญญีวิทยา · เวชศาสตร์ฉุกเฉิน (ผู้ประสานงาน ผศ.นพ.ตุลชัย อินทรัมพรรย์)</li>
+        <li><b>ก่อนวันเรียน</b> สมัคร TRC ที่ thaicpr.org (เช็กสถานะถ้าเคยสมัครแล้ว · ยังไม่มีเลขใบประกอบฯ ใส่ «-») → <b>Pretest ACLS 2020</b> ที่ testmoz.com/1962761 (Student Login · Passcode <code>ACLS2020</code> · 50 ข้อ ผ่าน 35 = 70% · ทำซ้ำได้) → แคปหน้าจอที่มีชื่อ-สกุลและคะแนน ไปยื่นกับเจ้าหน้าที่วันแรกของ ACLS 1</li>
+        <li><b>แต่งกาย</b> ชุดนิสิต + เสื้อกาวน์ยาว + บัตร · นิสิตหญิงนำกางเกงขายาวสุภาพมาเปลี่ยนในห้องเรียน (ห้ามใส่มาจากหอพัก · เปลี่ยนกลับเป็นกระโปรงเมื่อเสร็จ) · ห้ามกางเกงเล/กางเกงนอน</li>
+        <li><b>อื่น ๆ</b> ห้องแอร์เย็นมาก แนะนำเสื้อกันหนาว · ใส่ mask · ล้างมือก่อนเข้า station ทุกครั้ง</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Chest workshop</h3><div class="ws-when">ศ. 8 · 09.30–12.00 · กลุ่ม A, B</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>ศูนย์ฝึกทักษะการแพทย์เสมือนจริง ภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C</dd></div>
+        <div><dt>เตรียม</dt><dd>ดู recorded lecture 3 คลิป (Lung US · Initiation of MV · Arterial puncture)</dd></div>
+        <div><dt>ประเมิน</dt><dd>การเข้าเรียน + MCQ</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>ก่อนเข้า</b> ดู recorded lecture 2 เรื่อง (ตามตาราง 08.00–09.30): Ultrasonography of lung and pleural space (ผศ.(พิเศษ) นพ.นพพล ลีลายุวัฒนกุล) · Initiation of mechanical ventilation (ศ.นพ.ณัฐพงษ์ เจียมจริยธรรม) · Arterial puncture for blood gas (NEJM) — หน้า Recordings</li>
+        <li><b>workshop</b> 3 station หมุนเวียน station ละ 50 นาที: Ventilator · Shock · Ultrasound/Blood gas (09.30–10.20 / 10.20–11.10 / 11.10–12.00) · รอบบ่าย 13.00–15.30 = กลุ่ม C, D</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Communication skills in critical situations</h3><div class="ws-when">พ. 13 · 08.30–12.00</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>ห้องประชุมยาใจ ณ สงขลา อาคารหอพักและพัฒนาคณาจารย์ ชั้น 25</dd></div>
+        <div><dt>เตรียม</dt><dd>ดูวิดีโอ + เตรียมแนวทางสื่อสาร + ตัวแทน role play</dd></div>
+        <div><dt>ประเมิน</dt><dd>ตลอดกิจกรรม (กลุ่มย่อย · role play · อภิปราย) รายบุคคล + รายกลุ่ม</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>ผู้สอน</b> อาจารย์ศูนย์ชีวาภิบาล (ประสานงาน อ.นพ.ภรเอก มนัสวานิช)</li>
+        <li><b>กำหนดการ</b> 08.30–09.00 Introduction to empathic communication · 09.00–09.10 ชี้แจง · 09.10–09.25 แบ่งกลุ่มย่อยเตรียมแนวทาง · 09.30–10.15 Role play รอบ 1–2 · 10.15–10.30 พัก · 10.30–11.15 Role play รอบ 3–4 · 11.15–11.45 Debriefing · 11.45–12.00 Q&amp;A + feedback</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Clinical Ethics workshop (3000457)</h3><div class="ws-when">พ. 13 · 13.00–16.00</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>ห้อง 208, 213, 214, 215 อาคารแพทยพัฒน์ ชั้น 2</dd></div>
+        <div><dt>เตรียม</dt><dd>อ่านโจทย์ 4 ข้อ (Study Guide 2568 ภาคผนวก ข) + <b>นำโจทย์มาด้วย</b></dd></div>
+        <div><dt>ประเมิน</dt><dd>พฤติกรรมขณะเรียน (S/U)</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>รูปแบบ</b> 4 ข้อ หมุนเวียน ข้อละ 30 นาที: วิเคราะห์ 5 นาที · นำเสนอ 5 นาที · Discussion 15 นาที · Summary 5 นาที</li>
+        <li><b>ก่อนวัน</b> ทบทวนความรู้พื้นฐานทางจริยธรรม/กฎหมาย</li>
+        <li><b>อื่น ๆ</b> แขวนป้ายชื่อให้อาจารย์เห็นชัดเจน</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Hospital workflows &amp; Standard of service</h3><div class="ws-when">พฤ. 14 เก็บข้อมูล · พฤ. 21 นำเสนอ</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>OPD โรงพยาบาลจุฬาลงกรณ์ (พฤ. 14) → ห้องประชุม 324 อาคาร อปร (พฤ. 21)</dd></div>
+        <div><dt>ต้องทำ</dt><dd>ถามเจ้าหน้าที่ทุกคน cardiac arrest ณ จุดนั้น → สรุป Word · ส่ง Word + PPT → Patsarin.A@chula.ac.th</dd></div>
+        <div><dt>ประเมิน</dt><dd>อาจารย์ + หน่วยงาน และ peer review · ผ่าน ≥60% · บางส่วนออก MCQ</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>เก็บข้อมูล</b> พฤ. 14 09.00–12.00 · กลุ่ม A = OPD (โจทย์ A1–A5: ลงทะเบียน/ตรวจสอบสิทธิ · รับการตรวจ/นัด follow up · ตรวจวินิจฉัย · รับยา · สังคมสงเคราะห์) · แบ่งกลุ่มย่อย 5 กลุ่ม 9–10 คน</li>
+        <li><b>ภาระเพิ่มเติมทุกกลุ่ม</b> ถามเจ้าหน้าที่ทุกคนที่สัมภาษณ์ (ไม่เว้นคนงาน) ว่า cardiac arrest ณ จุดนั้นจะทำอย่างไร → สรุปเป็นไฟล์ Word (ระดับเจ้าหน้าที่ · หน่วยงาน · คำตอบ)</li>
+        <li><b>ส่งงาน</b> Word + PowerPoint → Patsarin.A@chula.ac.th · เอกสาร instruction ยังลงวันที่ปีก่อน («จ. 26 ม.ค. 2569 16.00 น.») — ปีนี้ยังไม่มีวันส่งประกาศ</li>
+        <li><b>นำเสนอ</b> พฤ. 21 09.00–16.00 ห้องประชุม 324 (เดิม 312/3) อาคาร อปร — ยึดตามตารางเรียน (ยืนยันกับ Plub 29 ธ.ค. 2569) · กลุ่มย่อยละ 10 นาที + หน่วยงานซักถาม · หลังจบชั่วโมง peer review ผ่าน Google Form (ยกเว้นตนเอง · ให้เต็มได้ไม่เกิน 3 คน)</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Multidisciplinary care for older patients</h3><div class="ws-when">ศ. 15 · 13.00–16.00</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>คลินิกผู้สูงวัยสุขภาพดี อาคาร ส.ธ. ชั้น 4</dd></div>
+        <div><dt>ศึกษา</dt><dd>Barthel (ADL) · SPPB · วิดีโอโภชนาการ · บทบาทนักสังคมสงเคราะห์</dd></div>
+        <div><dt>ประเมิน</dt><dd>global assessment of active participation</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>รูปแบบ</b> 4 กลุ่ม กลุ่มละ 12–13 คน · workshop 4 ฐาน ฐานละ 35 นาที · ดูว่าตนเองเริ่มที่ฐานไหน</li>
+        <li><b>ต้องศึกษา</b> <a href="https://mdcu.github.io/geriatric/FCC/workshop_protocol">mdcu.github.io/geriatric/FCC/workshop_protocol</a> (protocol + ฟอร์ม SPPB · แผ่นพับ + วิดีโอ)</li>
+        <li><b>เสริม</b> ช่อง YouTube คลินิก · เอกสารคำสอน · ลักษณะอาหารเหลว · STEADI (CDC) · โบรชัวร์อาหาร</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Orthopedic procedures</h3><div class="ws-when">จ. 18 · 13.00–16.00</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>ภูมิสิริมังคลานุสรณ์ ชั้น 11 โซน C</dd></div>
+        <div><dt>เวลา</dt><dd>13.00–14.30 บรรยาย · 14.30–16.00 ปฏิบัติ</dd></div>
+        <div><dt>ประเมิน</dt><dd>การเข้าเรียน</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>ผู้สอน</b> ภาควิชาออร์โธปิดิกส์ + สาขาโรคข้อและรูมาติสซั่ม (ประสานงานหลัก ผศ.นพ.กฤษณ์ เจริญลาภ)</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Medication safety &amp; Rational prescribing</h3><div class="ws-when">พ. 20 · 09.00–12.00</div></div>
+      <dl class="ws-facts">
+        <div><dt>ที่ไหน</dt><dd>ห้องทวี ตุมราศวิน (Smart Classroom) อาคาร อปร ชั้น M</dd></div>
+        <div><dt>เตรียม</dt><dd>iPad ของกลุ่มสำหรับฝึกปฏิบัติ</dd></div>
+        <div><dt>ประเมิน</dt><dd>การเข้าเรียน + MCQ</dd></div>
+      </dl>
+      <details class="fold"><summary>รายละเอียด</summary><div class="fold-body"><ul>
+        <li><b>ผู้สอน</b> ภาควิชาเภสัชวิทยา (ประสานงานหลัก ผศ.ดร.นพ.นพดล วัชระชัยสุรพล)</li>
+      </ul></div></details>
+    </article>
+
+    <article class="ws-card">
+      <div class="ws-head"><h3>Emotional wellbeing</h3><div class="ws-when">พฤ. 14 · 13.00–16.00</div></div>
+      <dl class="ws-facts">
+        <div><dt>สถานะ</dt><dd>ตารางเรียนไม่ระบุสถานที่/ผู้สอน และไม่มี instruction แยกในเว็บรายวิชา — รอประกาศจากรายวิชา (Teams «MDCU77 Call Centre»)</dd></div>
+      </dl>
+    </article>
+
+  </div>
 </section>
 
-<section id="links">
-<h2>ลิงก์และเอกสารทั้งหมด</h2>
-<div class="table-wrap">
-<table class="files">
-<thead><tr><th style="width:300px">ไฟล์ / หน้า</th><th>ลิงก์</th></tr></thead>
-<tbody>
-<tr><td>เว็บรายวิชา</td><td><a href="https://sites.google.com/chula.md/icc">https://sites.google.com/chula.md/icc</a></td></tr>
-<tr><td>Class Timetable (Sheets, 4 ชีต: Week 1–3 + Reschedule)</td><td><a href="https://docs.google.com/spreadsheets/d/10gJJ-7knuZUZO7vB44hSwvIdWiwWxZFM7UggFZh3ozk">10gJJ-7knuZUZO7vB44hSwvIdWiwWxZFM7UggFZh3ozk</a></td></tr>
-<tr><td>Student Names (Grouping + กลุ่ม A–D + Copy of student_list)</td><td><a href="https://docs.google.com/spreadsheets/d/1YeN23R9flTURdWMa4SeAJ6PbkVTpgUa_SusknniRKfo">1YeN23R9flTURdWMa4SeAJ6PbkVTpgUa_SusknniRKfo</a></td></tr>
-<tr><td>Course Syllabus 3000591</td><td><a href="https://drive.google.com/file/d/1OS617EbhoUwgOQsek0BEyDsVKNRkCdsm/view">1OS617EbhoUwgOQsek0BEyDsVKNRkCdsm</a></td></tr>
-<tr><td>Study Guide 2567 (คู่มือนิสิต · โจทย์ workshop)</td><td><a href="https://docs.google.com/document/d/1DnQ1odf63OHDCR-ZAWVPuxug3aTaKWUgGQv61JmuVT8/edit">1DnQ1odf63OHDCR-ZAWVPuxug3aTaKWUgGQv61JmuVT8</a></td></tr>
-<tr><td>Ethics Syllabus (2567)</td><td><a href="https://drive.google.com/file/d/1cPzxrzlBGc-GVrhAQNc_PWnfoEPBBPZB/view">1cPzxrzlBGc-GVrhAQNc_PWnfoEPBBPZB</a></td></tr>
-<tr><td>Ethics Study Guide 2568 (โจทย์ 4 ข้อ + ทฤษฎีจริยธรรม)</td><td><a href="https://drive.google.com/file/d/15ds05gWPf0IeLnJy4H3GcN5Lw9Und9os/view">15ds05gWPf0IeLnJy4H3GcN5Lw9Und9os</a></td></tr>
-<tr><td>Instruction — การเรียนแบบบรรยาย</td><td><a href="https://docs.google.com/document/d/1meSZhwwZV_BuyVUW0yNVQYFaPRB6oChRPow4sPo1iBU/edit">1meSZhwwZV_BuyVUW0yNVQYFaPRB6oChRPow4sPo1iBU</a></td></tr>
-<tr><td>Instruction — ACLS</td><td><a href="https://docs.google.com/document/d/1shgluBEJR76Je1sxjvXN9YLVpR_-DYuOzjj7PfsnixU/edit">1shgluBEJR76Je1sxjvXN9YLVpR_-DYuOzjj7PfsnixU</a></td></tr>
-<tr><td>คำแนะนำเรียน ACLS Provider (TRC card / Pretest)</td><td><a href="https://drive.google.com/file/d/1EnIO23B8aJpya_tcg6nV6bOZzsKe4YPO/view">1EnIO23B8aJpya_tcg6nV6bOZzsKe4YPO</a></td></tr>
-<tr><td>Instruction — Chest</td><td><a href="https://docs.google.com/document/d/1f56w42NbSh9gIRj0wU6tO4UBali0tDB5FMJoPe8_Dl8/edit">1f56w42NbSh9gIRj0wU6tO4UBali0tDB5FMJoPe8_Dl8</a></td></tr>
-<tr><td>Instruction — Communication skills</td><td><a href="https://docs.google.com/document/d/1zybWkBge5318eUkwQVKUJFto0qXzpVbga69Iqo_b2qI/edit">1zybWkBge5318eUkwQVKUJFto0qXzpVbga69Iqo_b2qI</a></td></tr>
-<tr><td>Instruction — Multidisciplinary care for older patients (1)</td><td><a href="https://docs.google.com/document/d/1XYuzTEqCKQHX89l1oFMlg1nRa7qQe69Jiv4NXOlx1vw/edit">1XYuzTEqCKQHX89l1oFMlg1nRa7qQe69Jiv4NXOlx1vw</a></td></tr>
-<tr><td>Instruction (2) — geriatric workshop protocol</td><td><a href="https://mdcu.github.io/geriatric/FCC/workshop_protocol">https://mdcu.github.io/geriatric/FCC/workshop_protocol</a></td></tr>
-<tr><td>Instruction — Orthopedic procedures</td><td><a href="https://docs.google.com/document/d/1pIwoTW_eNy7C5zGuOMOihBweWamaX-gRpGcOS_39Bvk/edit">1pIwoTW_eNy7C5zGuOMOihBweWamaX-gRpGcOS_39Bvk</a></td></tr>
-<tr><td>Instruction — Medication safety</td><td><a href="https://docs.google.com/document/d/1D7jhHCdrBxTXp_iFuMB3JURe51S4bCn1cFLxRGQmj4U/edit">1D7jhHCdrBxTXp_iFuMB3JURe51S4bCn1cFLxRGQmj4U</a></td></tr>
-<tr><td>Instruction — Hospital workflows</td><td><a href="https://docs.google.com/document/d/1bIeNIJpr51XQLvPZkrj1q9ViC2_uV7N9gAUB_V81faQ/edit">1bIeNIJpr51XQLvPZkrj1q9ViC2_uV7N9gAUB_V81faQ</a></td></tr>
-<tr><td>Schedule — Hospital workflow workshop (PDF, หน้างาน + เบอร์ประสานงาน)</td><td><a href="https://drive.google.com/file/d/1r7zfXivK8u7_lwzzKfnOS0xKgxGpINI0/view">1r7zfXivK8u7_lwzzKfnOS0xKgxGpINI0</a></td></tr>
-<tr><td>Handouts (โฟลเดอร์ · มีโฟลเดอร์ย่อย 2567 และ 2568)</td><td><a href="https://drive.google.com/drive/folders/1uhVbwFy85UEk3TeKb9UN3VKMT4GTfmkF">1uhVbwFy85UEk3TeKb9UN3VKMT4GTfmkF</a></td></tr>
-<tr><td>Materials — Chest workshop (6 ไฟล์)</td><td><a href="https://drive.google.com/drive/folders/1IzVhd5j85mFEfsxuUv1PHtu4GhAhfDSF">1IzVhd5j85mFEfsxuUv1PHtu4GhAhfDSF</a></td></tr>
-<tr><td>Materials — Communication skills (4 ไฟล์)</td><td><a href="https://drive.google.com/drive/folders/1suDU8p6QePNTuOqc4DbNScOk7gqEW9Fs">1suDU8p6QePNTuOqc4DbNScOk7gqEW9Fs</a></td></tr>
-<tr><td>Recordings (คลิป ICC อยู่ที่ปี 2567)</td><td><a href="https://sites.google.com/chula.md/icc/recorded">https://sites.google.com/chula.md/icc/recorded</a></td></tr>
-</tbody>
-</table>
-</div>
-
-<h3>Handouts 2568 (ไฟล์ที่เห็น)</h3>
-<p class="files">Acute_poisoning_assignment_2026 อ.สุชัย.docx · aoc_2025 อ.สุชัย.pdf · apap_2024 อ.สุชัย.pdf · EMER2026_slides อ.วาสิตา.pdf · Essential issues in Trauma.pptx อ.ศุภฤกษ์.pdf · HA.for.Med.Student_12-01-69 อ.สรรธวัช.pdf</p>
-
-<h3>Materials — Chest</h3>
-<p class="files">ARDS workshop.pdf · ICC Shock HANDOUT 2024.pdf · Initiation of MV for extern.pdf · Lung and pleura ultrasound for Extern March 2021.pdf · ultrasound handouts.pdf · Ventilator Airway.pdf</p>
-
-<h3>Materials — Communication skills</h3>
-<p class="files">เคสสอน Extern 2025.docx · Basic commuication in critical situation.pdf · ICC comm - แผนผังห้องเรียน.jpg · ICC comm - Instruction.pdf</p>
-
-<h3>Recordings (รายการในหน้าเว็บ)</h3>
-<ul>
-<li>Medical records and medical certificate — รศ.นพ.วิทยา ศรีดามา</li>
-<li>Workshop: Chest — Initiation of mechanical ventilation (ศ.นพ.ณัฐพงษ์ เจียมจริยธรรม) · Ultrasonography of lung and pleural space (ผศ.(พิเศษ) นพ.นพพล ลีลายุวัฒนกุล) · Arterial puncture for blood gas analysis (NEJM)</li>
-<li>Workshop: Communication skills — Basic communication in critical situations (อ.นพ.ลัญฉนศักดิ์ อรรฆยากร) · Breaking bad news to a patient (Grey's Anatomy / YouTube)</li>
-</ul>
-
-<h3>อาจารย์ · ผู้ประสานงาน</h3>
-<div class="table-wrap">
-<table>
-<tbody>
-<tr><th style="width:230px">ประกาศรายวิชา</th><td>Microsoft Teams channel «MDCU77 Call Centre»</td></tr>
-<tr><th>อาจารย์ผู้ประสานงาน</th><td>อ.นพ.ทชา พิทยาพิบูลพงศ์ — Thacha.P@chula.ac.th (MS Teams)</td></tr>
-<tr><th>เจ้าหน้าที่ผู้ประสานงาน</th><td>คุณปาริฉัตร วัฒนสิรานนท์ (พี่นุ้ย) · งานการศึกษาชั้นปริญญาตรี ฝ่ายวิชาการ ตึกอานันทมหิดล ชั้น 4 · 0 2256 4478, 0 2256 4454 ต่อ 124</td></tr>
-<tr><th>ศูนย์ Simulation &amp; CPR Center</th><td>อาคาร ส.ธ. ชั้น 16 · โทร 71616</td></tr>
-<tr><th>ส่งงาน Hospital workflows</th><td>Patsarin.A@chula.ac.th (อ.พัศรินทร์ อารยะธนิตกุล)</td></tr>
-</tbody>
-</table>
-</div>
-
-<h3>สำเนาบนเครื่อง</h3>
-<p class="files">C:\Users\Plubs\Documents\MDCU\icc-ethics\sources\ — class_timetable.xlsx · student_names.xlsx · syllabus_3000591.pdf · study_guide_2567.docx · ethics_syllabus.pdf · ethics_study_guide.pdf · acls_guide.pdf · sched_hospflow.pdf · instr_*.docx (8 ไฟล์)</p>
+<section id="rules" aria-labelledby="h-rules">
+  <h2 id="h-rules">กฎ · การลา · การแต่งกาย</h2>
+  <div class="stats">
+    <div class="stat"><b>≤16</b><span>ชม. — ลารวมได้ใน 3 สัปดาห์ (เกิน → คณะอนุกรรมการฯ พิจารณา)</span></div>
+    <div class="stat"><b>0</b><span>ขาด — workshop + ACLS ต้องเข้าครบ</span></div>
+    <div class="stat"><b>80%</b><span>เวลาเรียน Ethics ขั้นต่ำ (น้อยกว่า → U)</span></div>
+  </div>
+  <div class="callout danger"><b>ลาค่อนข้างยาก:</b> «ใครที่จะมีแพลนลาเรียน ให้ทักหา อ.ทชา ใน MS Teams เพื่อปรึกษาเรื่องการลาก่อนเสมอ» (ประกาศรายวิชา)</div>
+  <ul class="rules">
+    <li>ยื่นใบลาตามประกาศคณะ «แนวปฏิบัติในการลาของนิสิตในหลักสูตรแพทยศาสตรบัณฑิต พ.ศ. 2565» ที่ฝ่ายวิชาการ ตึกอานันทมหิดล ชั้น 4 — ขาดเรียนโดยไม่ยื่นเสี่ยงได้ <b>F</b></li>
+    <li>ช่วง workshop และ ACLS ต้องเข้าครบ — กรณีจำเป็นพิจารณาโดยอนุกรรมการฯ</li>
+    <li>แต่งกายตามข้อบังคับจุฬาฯ + เสื้อกาวน์ยาว + บัตรประจำตัวตลอดเวลาที่เรียนกลุ่มย่อย — แต่งผิดอาจไม่ให้เข้าเรียนและถือว่าขาดเรียน (ยกเว้น ACLS เรื่องกางเกงสุภาพ)</li>
+    <li>ลงชื่อเข้าเรียนแทนกัน → 0 คะแนนส่วนนั้น + รายงานต่อกลุ่มวิชาการพัฒนาตนเองฯ และฝ่ายกิจการนิสิต</li>
+    <li>Clinical Ethics: เรียนน้อยกว่า <b>80%</b> → U (ถ้าอนุกรรมการฯ เห็นว่าไม่มีเหตุอันควร)</li>
+    <li>บรรยาย (สัปดาห์ 1–2): live lecture / Q&amp;A / recording — ศึกษาหัวข้อมาก่อนเข้าเรียน ตรงเวลา</li>
+  </ul>
 </section>
 
-<section id="open">
-<h2>สรุปการยืนยัน</h2>
-<div class="table-wrap">
-<table>
-<thead><tr><th style="width:330px">เรื่อง</th><th style="width:110px">สถานะ</th><th>สรุป</th></tr></thead>
-<tbody>
-<tr><td>กลุ่มเรียน</td><td><b>ยืนยันแล้ว</b></td><td>กลุ่ม A (29 ธ.ค. 2569) — ใช้ได้ทั้ง 3 สัปดาห์</td></tr>
-<tr><td>วันนำเสนอ Hospital workflows</td><td><b>ยืนยันแล้ว</b></td><td>ยึดตามตารางเรียน: พฤ. 21 ม.ค. 2570 09.00–16.00 ห้องประชุม 324 อาคาร อปร (เอกสาร instruction/PDF ยังเป็นของปี 2569)</td></tr>
-<tr><td>ชีต «Reschedule»</td><td><b>ไม่ใช้</b></td><td>เป็นวันของปี 2569 (จ.19–พฤ.29 ม.ค. = 2026) ไม่ตรงกับปฏิทิน 2570</td></tr>
-<tr><td>ห้อง Emotional wellbeing (พฤ.14 13.00–16.00)</td><td>รอประกาศ</td><td>ตารางเรียนไม่ระบุ — รอประกาศใน Teams «MDCU77 Call Centre»</td></tr>
-<tr><td>จำนวนข้อ MCQ (ICC)</td><td>รอประกาศ</td><td>คู่มือ 2567 ระบุ 100 ข้อ / 120 นาที · ตารางเรียน 2569 ให้เวลา 08.30–10.30</td></tr>
-</tbody>
-</table>
-</div>
-<div class="callout info">วันที่ตรวจสอบข้อมูล: 29 ธ.ค. 2569 · ที่มา: ตารางเรียน 2569 (Sheets), ชีตแบ่งกลุ่ม, syllabus/study guide, instruction 8 ฉบับ, เว็บรายวิชา</div>
+<section id="assess" aria-labelledby="h-assess">
+  <h2 id="h-assess">การประเมินผล</h2>
+
+  <h3>3000591 ICC <span class="tag">Letter Grade</span></h3>
+  <div class="wbar" role="img" aria-label="น้ำหนักคะแนน ICC: MCQ 70 คะแนน พฤติกรรม 20 คะแนน งานกลุ่ม 10 คะแนน">
+    <span class="seg mcq" style="flex:70 1 0"><b>70</b> MCQ</span>
+    <span class="seg beha" style="flex:20 1 0"><b>20</b> พฤติกรรม</span>
+    <span class="seg work" style="flex:10 1 0"><b>10</b> งานกลุ่ม</span>
+  </div>
+  <ul class="crit">
+    <li><b>MCQ 70</b> — MPL Modified Cohen (60% ของ percentile ที่ 95)</li>
+    <li><b>พฤติกรรม 20</b> — อาจารย์/หน่วยงาน 3.1 + เพื่อนร่วมกลุ่ม 3.2 · MPL 60%</li>
+    <li><b>งานกลุ่ม 10</b> — นำเสนอ Hospital workflows (รวม peer review) · MPL 60%</li>
+    <li><b>ACLS</b> — S/U ผ่านทั้งภาคปฏิบัติและข้อเขียน</li>
+  </ul>
+  <div class="callout warn"><b>ได้ F ถ้า</b> คะแนน &lt; MPL · ACLS ได้ U · พฤติกรรม/ผลงาน &lt; MPL · ขาดเกิน 16 ชม. · ไม่ปัดเศษทศนิยม · สอบแก้ตัวได้ 1 ครั้ง (ความรู้/ทักษะเท่านั้น) ผ่าน = D</div>
+
+  <h3>3000457 Clinical Ethics <span class="tag">S/U</span></h3>
+  <div class="wbar" role="img" aria-label="น้ำหนักคะแนน Ethics: MCQ 40 ข้อ 100 คะแนน">
+    <span class="seg mcq" style="flex:100 1 0"><b>100</b> MCQ 40 ข้อ · MPL Modified Ebel</span>
+  </div>
+  <ul class="crit">
+    <li><b>พฤติกรรมการเรียน (workshop)</b> — S/U ผ่าน = S</li>
+    <li><b>ผลงานใน 3000499</b> — รายงาน RES discussion ชั้นปีที่ 4 (อายุรฯ · กุมารฯ · ศัลยฯ · สูติ-นรีฯ) — S/U ผ่าน = S</li>
+  </ul>
+  <div class="callout warn"><b>ได้ U ถ้า</b> MCQ &lt; MPL · พฤติกรรมหรือผลงาน U · เวลาเรียน &lt;80% · สอบแก้ตัว 1 ครั้ง (MCQ + รายงาน)</div>
+</section>
+
+<section id="links" aria-labelledby="h-links">
+  <h2 id="h-links">ลิงก์และเอกสาร</h2>
+  <div class="link-grid">
+
+    <div class="link-card">
+      <h3>เอกสารรายวิชา</h3>
+      <ul>
+        <li><a href="https://sites.google.com/chula.md/icc" target="_blank" rel="noopener noreferrer">เว็บรายวิชา <span>sites.google.com/chula.md/icc</span></a></li>
+        <li><a href="https://docs.google.com/spreadsheets/d/10gJJ-7knuZUZO7vB44hSwvIdWiwWxZFM7UggFZh3ozk" target="_blank" rel="noopener noreferrer">Class Timetable <span>Sheets · Week 1–3 + Reschedule</span></a></li>
+        <li><a href="https://docs.google.com/spreadsheets/d/1YeN23R9flTURdWMa4SeAJ6PbkVTpgUa_SusknniRKfo" target="_blank" rel="noopener noreferrer">Student Names · แบ่งกลุ่ม <span>Sheets</span></a></li>
+        <li><a href="https://drive.google.com/file/d/1OS617EbhoUwgOQsek0BEyDsVKNRkCdsm/view" target="_blank" rel="noopener noreferrer">Course Syllabus 3000591 <span>Drive · PDF</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1DnQ1odf63OHDCR-ZAWVPuxug3aTaKWUgGQv61JmuVT8/edit" target="_blank" rel="noopener noreferrer">Study Guide 2567 (คู่มือนิสิต · โจทย์ workshop) <span>Docs</span></a></li>
+        <li><a href="https://drive.google.com/file/d/1cPzxrzlBGc-GVrhAQNc_PWnfoEPBBPZB/view" target="_blank" rel="noopener noreferrer">Ethics Syllabus 2567 <span>Drive · PDF</span></a></li>
+        <li><a href="https://drive.google.com/file/d/15ds05gWPf0IeLnJy4H3GcN5Lw9Und9os/view" target="_blank" rel="noopener noreferrer">Ethics Study Guide 2568 (โจทย์ 4 ข้อ + ทฤษฎี) <span>Drive · PDF</span></a></li>
+      </ul>
+    </div>
+
+    <div class="link-card">
+      <h3>Instruction (8 ฉบับ)</h3>
+      <ul>
+        <li><a href="https://docs.google.com/document/d/1meSZhwwZV_BuyVUW0yNVQYFaPRB6oChRPow4sPo1iBU/edit" target="_blank" rel="noopener noreferrer">การเรียนแบบบรรยาย <span>Docs</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1shgluBEJR76Je1sxjvXN9YLVpR_-DYuOzjj7PfsnixU/edit" target="_blank" rel="noopener noreferrer">ACLS <span>Docs</span></a></li>
+        <li><a href="https://drive.google.com/file/d/1EnIO23B8aJpya_tcg6nV6bOZzsKe4YPO/view" target="_blank" rel="noopener noreferrer">ACLS Provider — TRC card / Pretest <span>Drive · PDF</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1f56w42NbSh9gIRj0wU6tO4UBali0tDB5FMJoPe8_Dl8/edit" target="_blank" rel="noopener noreferrer">Chest <span>Docs</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1zybWkBge5318eUkwQVKUJFto0qXzpVbga69Iqo_b2qI/edit" target="_blank" rel="noopener noreferrer">Communication skills <span>Docs</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1XYuzTEqCKQHX89l1oFMlg1nRa7qQe69Jiv4NXOlx1vw/edit" target="_blank" rel="noopener noreferrer">Multidisciplinary care for older patients <span>Docs</span></a></li>
+        <li><a href="https://mdcu.github.io/geriatric/FCC/workshop_protocol" target="_blank" rel="noopener noreferrer">Geriatric workshop protocol (2) <span>mdcu.github.io</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1pIwoTW_eNy7C5zGuOMOihBweWamaX-gRpGcOS_39Bvk/edit" target="_blank" rel="noopener noreferrer">Orthopedic procedures <span>Docs</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1D7jhHCdrBxTXp_iFuMB3JURe51S4bCn1cFLxRGQmj4U/edit" target="_blank" rel="noopener noreferrer">Medication safety <span>Docs</span></a></li>
+        <li><a href="https://docs.google.com/document/d/1bIeNIJpr51XQLvPZkrj1q9ViC2_uV7N9gAUB_V81faQ/edit" target="_blank" rel="noopener noreferrer">Hospital workflows <span>Docs</span></a></li>
+        <li><a href="https://drive.google.com/file/d/1r7zfXivK8u7_lwzzKfnOS0xKgxGpINI0/view" target="_blank" rel="noopener noreferrer">Schedule — Hospital workflow workshop <span>Drive · PDF</span></a></li>
+      </ul>
+    </div>
+
+    <div class="link-card">
+      <h3>Handouts &amp; Materials</h3>
+      <ul>
+        <li><a href="https://drive.google.com/drive/folders/1uhVbwFy85UEk3TeKb9UN3VKMT4GTfmkF" target="_blank" rel="noopener noreferrer">Handouts <span>Drive · โฟลเดอร์ 2567 + 2568</span></a></li>
+        <li><a href="https://drive.google.com/drive/folders/1IzVhd5j85mFEfsxuUv1PHtu4GhAhfDSF" target="_blank" rel="noopener noreferrer">Materials — Chest <span>Drive · 6 ไฟล์</span></a></li>
+        <li><a href="https://drive.google.com/drive/folders/1suDU8p6QePNTuOqc4DbNScOk7gqEW9Fs" target="_blank" rel="noopener noreferrer">Materials — Communication skills <span>Drive · 4 ไฟล์</span></a></li>
+      </ul>
+      <details class="fold">
+        <summary>รายชื่อไฟล์ที่เห็น</summary>
+        <div class="fold-body">
+          <p><b>Handouts 2568</b></p>
+          <p class="filelist">Acute_poisoning_assignment_2026 อ.สุชัย.docx · aoc_2025 อ.สุชัย.pdf · apap_2024 อ.สุชัย.pdf · EMER2026_slides อ.วาสิตา.pdf · Essential issues in Trauma.pptx อ.ศุภฤกษ์.pdf · HA.for.Med.Student_12-01-69 อ.สรรธวัช.pdf</p>
+          <p><b>Materials — Chest</b></p>
+          <p class="filelist">ARDS workshop.pdf · ICC Shock HANDOUT 2024.pdf · Initiation of MV for extern.pdf · Lung and pleura ultrasound for Extern March 2021.pdf · ultrasound handouts.pdf · Ventilator Airway.pdf</p>
+          <p><b>Materials — Communication skills</b></p>
+          <p class="filelist">เคสสอน Extern 2025.docx · Basic commuication in critical situation.pdf · ICC comm - แผนผังห้องเรียน.jpg · ICC comm - Instruction.pdf</p>
+        </div>
+      </details>
+    </div>
+
+    <div class="link-card">
+      <h3>Recordings</h3>
+      <ul>
+        <li><a href="https://sites.google.com/chula.md/icc/recorded" target="_blank" rel="noopener noreferrer">หน้า Recordings <span>sites.google.com/chula.md/icc/recorded</span></a></li>
+      </ul>
+      <details class="fold">
+        <summary>รายการคลิปในหน้า</summary>
+        <div class="fold-body"><ul>
+          <li>Medical records and medical certificate — รศ.นพ.วิทยา ศรีดามา</li>
+          <li>Workshop: Chest — Initiation of mechanical ventilation (ศ.นพ.ณัฐพงษ์ เจียมจริยธรรม) · Ultrasonography of lung and pleural space (ผศ.(พิเศษ) นพ.นพพล ลีลายุวัฒนกุล) · Arterial puncture for blood gas analysis (NEJM)</li>
+          <li>Workshop: Communication skills — Basic communication in critical situations (อ.นพ.ลัญฉนศักดิ์ อรรฆยากร) · Breaking bad news to a patient (Grey's Anatomy / YouTube)</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="link-card">
+      <h3>ติดต่อ · ผู้ประสานงาน</h3>
+      <ul class="contacts">
+        <li><b>ประกาศรายวิชา</b>Microsoft Teams channel «MDCU77 Call Centre»</li>
+        <li><b>อาจารย์ผู้ประสานงาน</b>อ.นพ.ทชา พิทยาพิบูลพงศ์ — Thacha.P@chula.ac.th (MS Teams)</li>
+        <li><b>เจ้าหน้าที่ผู้ประสานงาน</b>คุณปาริฉัตร วัฒนสิรานนท์ (พี่นุ้ย) · งานการศึกษาชั้นปริญญาตรี ฝ่ายวิชาการ ตึกอานันทมหิดล ชั้น 4 · 0 2256 4478, 0 2256 4454 ต่อ 124</li>
+        <li><b>Simulation &amp; CPR Center</b>อาคาร ส.ธ. ชั้น 16 · โทร 71616</li>
+        <li><b>ส่งงาน Hospital workflows</b>Patsarin.A@chula.ac.th (อ.พัศรินทร์ อารยะธนิตกุล)</li>
+      </ul>
+    </div>
+
+    <div class="link-card">
+      <h3>สำเนาบนเครื่อง</h3>
+      <details class="fold" open>
+        <summary>โฟลเดอร์ sources</summary>
+        <div class="fold-body">
+          <p class="filelist mono">C:\Users\Plubs\Documents\MDCU\icc-ethics\sources\</p>
+          <p class="filelist">class_timetable.xlsx · student_names.xlsx · syllabus_3000591.pdf · study_guide_2567.docx · ethics_syllabus.pdf · ethics_study_guide.pdf · acls_guide.pdf · sched_hospflow.pdf · instr_*.docx (8 ไฟล์)</p>
+        </div>
+      </details>
+    </div>
+
+  </div>
+</section>
+
+<section id="open" aria-labelledby="h-open">
+  <h2 id="h-open">ยืนยันแล้ว · รอประกาศ</h2>
+  <ul class="status">
+    <li><span class="st ok">ยืนยัน</span><div><b>กลุ่มเรียน</b> — กลุ่ม A (29 ธ.ค. 2569) ใช้ได้ทั้ง 3 สัปดาห์</div></li>
+    <li><span class="st ok">ยืนยัน</span><div><b>วันนำเสนอ Hospital workflows</b> — ยึดตามตารางเรียน: พฤ. 21 ม.ค. 2570 09.00–16.00 ห้องประชุม 324 อาคาร อปร (instruction/PDF ยังเป็นของปี 2569)</div></li>
+    <li><span class="st no">ไม่ใช้</span><div><b>ชีต «Reschedule»</b> — เป็นวันของปี 2569 (จ. 19–พฤ. 29 ม.ค. = 2026) ไม่ตรงกับปฏิทิน 2570</div></li>
+    <li><span class="st wait">รอประกาศ</span><div><b>ห้อง Emotional wellbeing</b> (พฤ. 14 13.00–16.00) — ตารางเรียนไม่ระบุ</div></li>
+    <li><span class="st wait">รอประกาศ</span><div><b>จำนวนข้อ MCQ (ICC)</b> — คู่มือ 2567 ระบุ 100 ข้อ/120 นาที · ตารางเรียน 2569 ให้เวลา 08.30–10.30</div></li>
+  </ul>
+  <p class="fine">วันที่ตรวจสอบข้อมูล: 29 ธ.ค. 2569 · ที่มา: ตารางเรียน 2569 (Sheets) · ชีตแบ่งกลุ่ม · syllabus/study guide · instruction 8 ฉบับ · เว็บรายวิชา</p>
 </section>
 
 </main>
+
+<script>
+(function () {
+  var KEY = 'plub.icc.todo';
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+  var boxes = document.querySelectorAll('.checklist input[type="checkbox"][data-k]');
+  Array.prototype.forEach.call(boxes, function (cb) {
+    var label = cb.closest('label');
+    function paint() { if (label) label.classList.toggle('done', cb.checked); }
+    if (state[cb.getAttribute('data-k')]) cb.checked = true;
+    paint();
+    cb.addEventListener('change', function () {
+      state[cb.getAttribute('data-k')] = cb.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {}
+      paint();
+    });
+  });
+  window.addEventListener('beforeprint', function () {
+    Array.prototype.forEach.call(document.querySelectorAll('details'), function (d) { d.open = true; });
+  });
+})();
+</script>
 </body>
 </html>
