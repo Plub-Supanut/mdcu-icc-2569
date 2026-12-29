@@ -26,18 +26,18 @@
 
 ## What's inside
 
-หน้าเว็บแบ่งเป็น 3 ชั้น: **เห็นภาพรวมในจอเดียว → สิ่งที่ต้องทำ → รายละเอียด**
+หน้าเว็บเป็น **แท็บ (tabs) 8 ส่วน** — แสดงทีละส่วน ใช้แป้นลูกศรซ้าย-ขวาได้ และเปิดตรงได้ด้วย hash เช่น `#week2`, `#d-22`, `#assess`
 
-- **ภาพรวม** — ตัวเลขสำคัญ (3 สัปดาห์ · 25 ชม. บรรยาย · 13 ชม. กลุ่มย่อย · 21 ชม. คลินิก), การ์ด 2 วิชา, ห้องเรียน W1, กลุ่ม A และที่ตั้งทุกอาคาร (พับ)
-- **ปฏิทิน 3 สัปดาห์** — กริด 5 วัน × 3 สัปดาห์ ชิปสีตามประเภทกิจกรรม (บรรยาย · workshop · ภาคสนาม · สอบ · SDL · อื่น ๆ) พร้อมเครื่องหมาย `!` เมื่อมีสิ่งที่ต้องเตรียม — กดวันที่เพื่อกระโดดไปกำหนดการของวันนั้น
-- **ต้องทำก่อน** — checklist 9 ข้อเรียงตามเดดไลน์ ติ๊กแล้วบันทึกใน `localStorage` (Pretest ACLS, คลิป Chest, โจทย์ Ethics, Barthel/SPPB, iPad ฯลฯ)
-- **สัปดาห์ 1–3** — การ์ดรายวัน: เวลา + หัวข้อ/กิจกรรม + สถานที่ + ป้ายเตือนก่อนเรียน; ชื่อผู้สอนอยู่ใน `<details>` ของแต่ละวัน
-- **Workshop** — การ์ดสรุป 3 บรรทัด **ที่ไหน · เตรียม · ประเมิน** ทุก workshop (ACLS, Chest, Communication skills, Clinical Ethics, Hospital workflows, Geriatric care, Orthopedic, Medication safety, Emotional wellbeing) + รายละเอียดเต็มใน `<details>`
-- **กฎ · การลา · การแต่งกาย** — stat tile (`≤16 ชม.`, `0 ขาด`, `80%`) + กฎที่เหลือ
-- **การประเมินผล** — weight bar 70 / 20 / 10 ของ ICC, 100 คะแนน MCQ ของ Ethics และเงื่อนไข F/U
-- **ลิงก์และเอกสาร** — จัดกลุ่มเป็นการ์ด (เอกสารรายวิชา · Instruction 8 ฉบับ · Handouts/Materials · Recordings · ติดต่อ) แสดงชื่อย่อ ไม่โชว์ ID ยาว
-- **ยืนยันแล้ว · รอประกาศ** — สถานะข้อมูล ณ 29 ธ.ค. 2569 พร้อมป้ายสถานะ
-- **Responsive** — เดสก์ท็อป/แท็บเล็ต 2 คอลัมน์, มือถือ 1 คอลัมน์, tap target ≥ 44px, ไม่มี horizontal scroll (ตรวจ 320–1440px) · ธีมมืดตามระบบ · print CSS + PDF
+- **ภาพรวม** — ตัวเลขสำคัญ (3 สัปดาห์ · 25 ชม. บรรยาย · 13 ชม. กลุ่มย่อย · 21 ชม. คลินิก), การ์ด 2 วิชา, ห้องเรียน W1, กลุ่ม A, ที่ตั้งทุกอาคาร (พับ) และสถานะการยืนยัน 5 ข้อ
+- **ปฏิทิน** — กริด 5 วัน × 3 สัปดาห์ ชิปสีตามประเภทกิจกรรม + legend + `!` เตือนวันต้องเตรียม; กดวันแล้วสลับไปแท็บตารางเรียนที่วันนั้นทันที
+- **ตารางเรียน** — การ์ดรายวันของ W1–W3 (เวลา · หัวข้อ/กิจกรรม · สถานที่ · ป้ายเตือน) ชื่อผู้สอนพับใน `<details>` ของแต่ละวัน
+- **ต้องทำ** — checklist 9 ข้อเรียงตามเดดไลน์ ติ๊กแล้วจำใน `localStorage` (`plub.icc.todo`)
+- **Workshop** — การ์ด "ที่ไหน · เตรียม · ประเมิน" ทั้ง 9 workshop + รายละเอียดเต็มใน `<details>`
+- **กฎ** — stat tile (`≤16 ชม.`, `0 ขาด`, `80%`) + กฎการลา/แต่งกาย
+- **ประเมิน** — weight bar 70 / 20 / 10 ของ ICC, 100 คะแนน MCQ ของ Ethics, เงื่อนไข F/U
+- **ลิงก์** — การ์ดจัดกลุ่ม (เอกสารรายวิชา · Instruction 8 ฉบับ · Handouts/Materials · Recordings · ติดต่อ · สำเนาบนเครื่อง)
+- **Navigation:** app bar + sticky tab bar; มือถือเป็นกริด 4 × 2 (ไม่เลื่อนแนวนอน) · tap target ≥ 44px · dark mode ตามระบบ · print แสดงทุกแท็บ
+- **A11y:** ARIA `tablist`/`tab`/`tabpanel`, roving tabindex, ลูกศร + Home/End, axe-core 0 violations ทั้ง light/dark ทุกแท็บ
 
 ## Screenshot
 
@@ -45,14 +45,14 @@
 
 ## Quick start
 
-1. เปิดเว็บ: **https://plub-supanut.github.io/mdcu-icc-2569/** — ใช้แถบนำทางเพื่อกระโดดไปหัวข้อที่ต้องการ
+1. เปิดเว็บ: **https://plub-supanut.github.io/mdcu-icc-2569/** — เลือกส่วนจากแถบแท็บด้านบน (ภาพรวม · ปฏิทิน · ตารางเรียน · ต้องทำ · Workshop · กฎ · ประเมิน · ลิงก์)
 2. ดาวน์โหลด [icc-ethics-2569.pdf](icc-ethics-2569.pdf) ถ้าต้องการเปิดแบบออฟไลน์หรือพิมพ์
 3. ตรวจสอบกลุ่มของตัวเองก่อนใช้ตาราง — หน้านี้เป็น **กลุ่ม A** เท่านั้น
 
 ## Print / PDF
 
 กด `Ctrl + P` / `Cmd + P` ในเบราว์เซอร์ — เลือก A4 (เปิด Background graphics ถ้าต้องการพื้นหลังครบ)
-ไฟล์ [icc-ethics-2569.pdf](icc-ethics-2569.pdf) ที่แนบมาใช้ได้เลยไม่ต้องพิมพ์เอง (9 หน้า A4 · เปิด `<details>` ทั้งหมดเป็นเนื้อหาเต็ม)
+ไฟล์ [icc-ethics-2569.pdf](icc-ethics-2569.pdf) ที่แนบมาใช้ได้เลยไม่ต้องพิมพ์เอง (8 หน้า A4 · ครบทุกแท็บ + เปิด `<details>` ทั้งหมด)
 ตอนกดพิมพ์จากเบราว์เซอร์ สคริปต์จะเปิด `<details>` ทั้งหมดให้อัตโนมัติ (`beforeprint`)
 
 ## Project structure
@@ -62,7 +62,7 @@ index.html                    หน้าเว็บทั้งหมด (HTM
 icc-ethics-2569.pdf           PDF สำหรับพิมพ์/แชร์ (A4)
 assets/og-card.png            OG / social preview 1280×640
 docs/preview.png              ภาพ preview จาก index.html (1440px)
-docs/releases/                Release notes (v1.0.0.md, v2.0.0.md)
+docs/releases/                Release notes (v1.0.0.md, v2.0.0.md, v3.0.0.md)
 scripts/build_pdf.py          สร้าง icc-ethics-2569.pdf จาก index.html (Playwright)
 .github/workflows/pages.yml   GitHub Pages deploy
 .github/workflows/ci.yml      ตรวจไฟล์และเนื้อหาหลักก่อน merge

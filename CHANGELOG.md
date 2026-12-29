@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.0] - 2026-12-29
+
+### Changed
+
+- **Tabbed navigation replaces the single stacked page** — 8 tabs (`ภาพรวม · ปฏิทิน · ตารางเรียน · ต้องทำ · Workshop · กฎ · ประเมิน · ลิงก์`) with one panel visible at a time, ARIA `tablist`/`tab`/`tabpanel`, arrow-key navigation, deep links (`#overview`, `#week2`, `#d-13`, legacy `#open`/`#todo`) and print fallback that shows every panel.
+- **New application chrome** — compact app bar (mark, title, date/group, PDF button) plus a sticky tab bar; on phones the tabs reflow into a 4 × 2 grid instead of a sideways-scrolling strip.
+- **Visual system refresh** — warmer neutral surfaces, hairline dividers instead of drop-shadowed card stacks, one 14/10/8 radius scale, IBM Plex Mono for numbers and times, 44 px minimum tap targets on phones.
+- **Calendar day cells open the schedule tab** and scroll straight to that day's card.
+- Rebuilt `icc-ethics-2569.pdf` (8 A4 pages, every panel + open `<details>`) and `docs/preview.png`.
+
 ## [2.0.0] - 2026-12-29
 
 ### Changed
