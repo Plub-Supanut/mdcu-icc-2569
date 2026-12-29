@@ -22,6 +22,7 @@ jobs:
           test -f docs/preview.png
           test -f docs/releases/v1.0.0.md
           test -f docs/releases/v2.0.0.md
+          test -f docs/releases/v3.0.0.md
           test -f scripts/build_pdf.py
           test -f CHANGELOG.md
           test -f README.md
