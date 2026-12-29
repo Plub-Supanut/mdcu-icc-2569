@@ -26,18 +26,17 @@
 
 ## What's inside
 
-หน้าเว็บเป็น **แท็บ (tabs) 8 ส่วน** — แสดงทีละส่วน ใช้แป้นลูกศรซ้าย-ขวาได้ และเปิดตรงได้ด้วย hash เช่น `#week2`, `#d-22`, `#assess`
+หน้าเว็บเป็น **แท็บ 7 ส่วน** (ปุ่มกลมด้านบน · แสดงทีละแท็บ · เปิดตรงด้วย `#week2`, `#d-22`, `#assess`)
 
-- **ภาพรวม** — ตัวเลขสำคัญ (3 สัปดาห์ · 25 ชม. บรรยาย · 13 ชม. กลุ่มย่อย · 21 ชม. คลินิก), การ์ด 2 วิชา, ห้องเรียน W1, กลุ่ม A, ที่ตั้งทุกอาคาร (พับ) และสถานะการยืนยัน 5 ข้อ
-- **ปฏิทิน** — กริด 5 วัน × 3 สัปดาห์ ชิปสีตามประเภทกิจกรรม + legend + `!` เตือนวันต้องเตรียม; กดวันแล้วสลับไปแท็บตารางเรียนที่วันนั้นทันที
-- **ตารางเรียน** — การ์ดรายวันของ W1–W3 (เวลา · หัวข้อ/กิจกรรม · สถานที่ · ป้ายเตือน) ชื่อผู้สอนพับใน `<details>` ของแต่ละวัน
-- **ต้องทำ** — checklist 9 ข้อเรียงตามเดดไลน์ ติ๊กแล้วจำใน `localStorage` (`plub.icc.todo`)
-- **Workshop** — การ์ด "ที่ไหน · เตรียม · ประเมิน" ทั้ง 9 workshop + รายละเอียดเต็มใน `<details>`
+- **ภาพรวม** — ตัวเลขสำคัญ (3 สัปดาห์ · 25 / 13 / 21 ชม.), 2 วิชา, ห้องเรียน W1, กลุ่ม A, ที่ตั้งทุกอาคาร (พับ), สถานะการยืนยัน 5 ข้อ
+- **ตารางเรียน** — ปฏิทิน 5 วัน × 3 สัปดาห์ แสดง**ทุกคาบ**ในแต่ละวัน (เวลา + หัวข้อ) แถบสีตามประเภทกิจกรรม + สถานที่ + ผู้สอนใน `<details>` ของวันนั้น
+- **ต้องทำ** — checklist 9 ข้อเรียงตามเดดไลน์ (จำใน `localStorage`)
+- **Workshop** — การ์ด "ที่ไหน · เตรียม · ประเมิน" 9 workshop + รายละเอียดเต็ม
 - **กฎ** — stat tile (`≤16 ชม.`, `0 ขาด`, `80%`) + กฎการลา/แต่งกาย
-- **ประเมิน** — weight bar 70 / 20 / 10 ของ ICC, 100 คะแนน MCQ ของ Ethics, เงื่อนไข F/U
+- **ประเมิน** — weight bar 70 / 20 / 10 (ICC), 100 MCQ (Ethics), เงื่อนไข F/U
 - **ลิงก์** — การ์ดจัดกลุ่ม (เอกสารรายวิชา · Instruction 8 ฉบับ · Handouts/Materials · Recordings · ติดต่อ · สำเนาบนเครื่อง)
-- **Navigation:** app bar + sticky tab bar; มือถือเป็นกริด 4 × 2 (ไม่เลื่อนแนวนอน) · tap target ≥ 44px · dark mode ตามระบบ · print แสดงทุกแท็บ
-- **A11y:** ARIA `tablist`/`tab`/`tabpanel`, roving tabindex, ลูกศร + Home/End, axe-core 0 violations ทั้ง light/dark ทุกแท็บ
+- **Nav:** แถบปุ่มกลมติดบน (มือถือเลื่อนแนวนอนแถวเดียว) · tap target ≥ 44px · dark mode ตามระบบ · print แสดงทุกแท็บ
+- **A11y:** ARIA `tablist`/`tab`/`tabpanel`, roving tabindex, ลูกศร ←→ + Home/End, axe-core 0 violations light+dark ทุกแท็บ
 
 ## Screenshot
 
@@ -45,14 +44,14 @@
 
 ## Quick start
 
-1. เปิดเว็บ: **https://plub-supanut.github.io/mdcu-icc-2569/** — เลือกส่วนจากแถบแท็บด้านบน (ภาพรวม · ปฏิทิน · ตารางเรียน · ต้องทำ · Workshop · กฎ · ประเมิน · ลิงก์)
+1. เปิดเว็บ: **https://plub-supanut.github.io/mdcu-icc-2569/** — เลือกส่วนจากปุ่มกลมด้านบน (ภาพรวม · ตารางเรียน · ต้องทำ · Workshop · กฎ · ประเมิน · ลิงก์)
 2. ดาวน์โหลด [icc-ethics-2569.pdf](icc-ethics-2569.pdf) ถ้าต้องการเปิดแบบออฟไลน์หรือพิมพ์
 3. ตรวจสอบกลุ่มของตัวเองก่อนใช้ตาราง — หน้านี้เป็น **กลุ่ม A** เท่านั้น
 
 ## Print / PDF
 
 กด `Ctrl + P` / `Cmd + P` ในเบราว์เซอร์ — เลือก A4 (เปิด Background graphics ถ้าต้องการพื้นหลังครบ)
-ไฟล์ [icc-ethics-2569.pdf](icc-ethics-2569.pdf) ที่แนบมาใช้ได้เลยไม่ต้องพิมพ์เอง (8 หน้า A4 · ครบทุกแท็บ + เปิด `<details>` ทั้งหมด)
+ไฟล์ [icc-ethics-2569.pdf](icc-ethics-2569.pdf) ที่แนบมาใช้ได้เลยไม่ต้องพิมพ์เอง (6 หน้า A4 · ครบทุกแท็บ + เปิด `<details>` ทั้งหมด)
 ตอนกดพิมพ์จากเบราว์เซอร์ สคริปต์จะเปิด `<details>` ทั้งหมดให้อัตโนมัติ (`beforeprint`)
 
 ## Project structure
@@ -62,7 +61,7 @@ index.html                    หน้าเว็บทั้งหมด (HTM
 icc-ethics-2569.pdf           PDF สำหรับพิมพ์/แชร์ (A4)
 assets/og-card.png            OG / social preview 1280×640
 docs/preview.png              ภาพ preview จาก index.html (1440px)
-docs/releases/                Release notes (v1.0.0.md, v2.0.0.md, v3.0.0.md)
+docs/releases/                Release notes (v1.0.0.md, v2.0.0.md, v3.0.0.md, v4.0.0.md)
 scripts/build_pdf.py          สร้าง icc-ethics-2569.pdf จาก index.html (Playwright)
 .github/workflows/pages.yml   GitHub Pages deploy
 .github/workflows/ci.yml      ตรวจไฟล์และเนื้อหาหลักก่อน merge
