@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.0.0] - 2026-12-29
+
+### Changed
+
+- **Timetable is now a real calendar** — 5-day × 3-week grid where every day cell lists all sessions (start time + topic), colour-barred by activity type, with venue line and a `<details>` for teachers. The count-only chips calendar and the separate timetable panel were merged into one detailed view.
+- **Tab bar back to the pill style** — single row of rounded pills (active = filled teal), matching the earlier look, sticky at the top; on phones the pills scroll horizontally in one line instead of wrapping into a 2-row grid.
+- **7 tabs** — ภาพรวม · ตารางเรียน · ต้องทำ · Workshop · กฎ · ประเมิน · ลิงก์ (the separate ปฏิทิน tab is gone because the timetable itself now shows the detail).
+- Calendar day cards keep natural height (no stretched empty cards), day anchors (`#d-4` …) highlight the target day.
+- Rebuilt `icc-ethics-2569.pdf` (6 A4 pages, all panels + open `<details>`) and `docs/preview.png`.
+
 ## [3.0.0] - 2026-12-29
 
 ### Changed
